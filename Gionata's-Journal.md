@@ -1,4 +1,3 @@
-# GIONATA'S JOURNAL
 ### 8/28/2019
 ### From 16:30 to 17:30 EST (1.0 hour)
 Set up GitHub repository, Google Drive folder and ZenHub. Sent all the required invitations to the rest of the group.
