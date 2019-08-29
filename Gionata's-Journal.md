@@ -15,3 +15,4 @@ Started my personal journal on the GitHub repository's wiki, made the first entr
 |-------|-------|
 |  8/28 |  1.0  |
 |  8/29 |  0.17 |
+| Total |  1.17 |
