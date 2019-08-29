@@ -4,4 +4,4 @@ The wiki contains this home page and a page for each person in the group to use 
 #
 The journals in this wiki are:
 
-[Gionata's journal](https://github.com/GionataB/CIS467-Capstone.wiki.git)
+[Gionata's journal](https://github.com/GionataB/CIS467-Capstone/wiki/Gionata's-Journal)
