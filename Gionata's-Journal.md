@@ -15,9 +15,17 @@ Added the ZenHub extension to Chrome.
 Posted the link to the GitHub repository on the slack channel.
 # 
 
+### 9/3/2019
+### From 22:15 to 22:45 EST (0.5 hours)
+Worked on the prospectus.
+
+Copied the prospectus information from a local file made by Clay, and pasted it on the shared drive folder.
+#
+
 ## Time Tally
 |  Day  | Hours |
 |-------|-------|
 |  8/28 |  1.0  |
 |  8/29 |  0.5  |
-| Total |  1.5  |
+|  9/03 |  0.5  |
+| Total |  2.0  |
