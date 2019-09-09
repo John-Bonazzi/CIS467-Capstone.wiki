@@ -3,7 +3,6 @@
 Set up GitHub repository, Google Drive folder and ZenHub. 
 
 Sent all the required invitations to the rest of the group.
-
 # 
 
 ### 8/29/2019
@@ -22,10 +21,15 @@ Worked on the prospectus.
 Copied the prospectus information from a local file made by Clay, and pasted it on the shared drive folder.
 #
 
+### 9/8/2019 -> 9/9/2019
+### From 23:30 to 0:00 EST (0.5 hours)
+Worked on the prospectus, wrapping up the platforming and tooling part.
+
 ## Time Tally
 |  Day  | Hours |
 |-------|-------|
 |  8/28 |  1.0  |
 |  8/29 |  0.5  |
 |  9/03 |  0.5  |
-| Total |  2.0  |
+|  9/08 |  0.5  |
+| Total |  2.5  |
