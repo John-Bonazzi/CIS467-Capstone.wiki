@@ -24,6 +24,14 @@ Copied the prospectus information from a local file made by Clay, and pasted it 
 ### 9/8/2019 -> 9/9/2019
 ### From 23:30 to 0:00 EST (0.5 hours)
 Worked on the prospectus, wrapping up the platforming and tooling part.
+#
+
+### 9/10/2019
+### From 14:30 to 15:30 EST (1.0 hour)
+Started looking into non-relational databases using JSON files to store data.
+
+Started writing a python utility to create, manage and edit JSON files.
+#
 
 ## Time Tally
 |  Day  | Hours |
@@ -32,4 +40,5 @@ Worked on the prospectus, wrapping up the platforming and tooling part.
 |  8/29 |  0.5  |
 |  9/03 |  0.5  |
 |  9/08 |  0.5  |
-| Total |  2.5  |
+|  9/10 |  1.0  |
+| Total |  3.5  |
