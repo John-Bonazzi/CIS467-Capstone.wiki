@@ -33,6 +33,26 @@ Started looking into non-relational databases using JSON files to store data.
 Started writing a python utility to create, manage and edit JSON files.
 #
 
+### 9/12/2019
+### From 14:30 to 15:30 EST (1.0 hour)
+Tried to come up with some solutions on how the knowledge base should look like.
+
+Tried to identify the required elements for an entry in the database.
+
+Started writing documentation to explain how the database will work.
+#
+
+### 9/15/2019
+### From 3:00 to 4:00 EST (1.0 hour)
+From the solutions I came up on 9/12, I picked one and expanded it.
+
+Expanded the documentation with some examples, and an overview on how the program will work with the database.
+### From 12:30 to 13:00 EST (0.5 hours)
+Added some issues in the backlog.
+
+Started working on the custom sidebar.
+#
+
 ## Time Tally
 |  Day  | Hours |
 |-------|-------|
@@ -41,4 +61,5 @@ Started writing a python utility to create, manage and edit JSON files.
 |  9/03 |  0.5  |
 |  9/08 |  0.5  |
 |  9/10 |  1.0  |
-| Total |  3.5  |
+|  9/12 |  1.0  |
+| Total |  4.5  |
