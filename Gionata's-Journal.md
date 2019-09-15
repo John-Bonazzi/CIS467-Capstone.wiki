@@ -54,6 +54,9 @@ Started working on the custom sidebar.
 ### From 14:00 to 14:30 EST (0.5 hours)
 Created a pdf file with a graph to showcase a complex example of something the database should be capable of doing.
 
+### From 18:00 to 19:00 EST (1.0 hours)
+Created a few sample files to showcase the database in the class presentation.
+
 #
 
 ## Time Tally
@@ -65,4 +68,5 @@ Created a pdf file with a graph to showcase a complex example of something the d
 |  9/08 |  0.5  |
 |  9/10 |  1.0  |
 |  9/12 |  1.0  |
-| Total |  4.5  |
+|  9/15 |  3.0  |
+| Total |  7.5  |
