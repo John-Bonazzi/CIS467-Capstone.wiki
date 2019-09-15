@@ -51,6 +51,9 @@ Expanded the documentation with some examples, and an overview on how the progra
 Added some issues in the backlog.
 
 Started working on the custom sidebar.
+### From 14:00 to 14:30 EST (0.5 hours)
+Created a pdf file with a graph to showcase a complex example of something the database should be capable of doing.
+
 #
 
 ## Time Tally
