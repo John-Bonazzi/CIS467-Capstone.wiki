@@ -1,5 +1,4 @@
-## Home
-* [Overview](https://github.com/GionataB/CIS467-Capstone/wiki)
+## [Home](https://github.com/GionataB/CIS467-Capstone/wiki)
 
 ## Deliverables
 ### [Prospectus](https://github.com/GionataB/CIS467-Capstone/wiki/Prospectus)
