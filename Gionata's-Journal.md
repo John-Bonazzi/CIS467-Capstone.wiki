@@ -3,7 +3,8 @@
 Set up GitHub repository, Google Drive folder and ZenHub. 
 
 Sent all the required invitations to the rest of the group.
-# 
+
+---
 
 ### 8/29/2019
 ### From 14:30 to 15:00 EST (0.5 hours)
@@ -12,26 +13,30 @@ Started my personal journal on the GitHub repository's wiki, made the first entr
 Added the ZenHub extension to Chrome.
 
 Posted the link to the GitHub repository on the slack channel.
-# 
+
+---
 
 ### 9/3/2019
 ### From 22:15 to 22:45 EST (0.5 hours)
 Worked on the prospectus.
 
 Copied the prospectus information from a local file made by Clay, and pasted it on the shared drive folder.
-#
+
+---
 
 ### 9/8/2019 -> 9/9/2019
 ### From 23:30 to 0:00 EST (0.5 hours)
 Worked on the prospectus, wrapping up the platforming and tooling part.
-#
+
+---
 
 ### 9/10/2019
 ### From 14:30 to 15:30 EST (1.0 hour)
 Started looking into non-relational databases using JSON files to store data.
 
 Started writing a python utility to create, manage and edit JSON files.
-#
+
+---
 
 ### 9/12/2019
 ### From 14:30 to 15:30 EST (1.0 hour)
@@ -40,7 +45,8 @@ Tried to come up with some solutions on how the knowledge base should look like.
 Tried to identify the required elements for an entry in the database.
 
 Started writing documentation to explain how the database will work.
-#
+
+---
 
 ### 9/15/2019
 ### From 3:00 to 4:00 EST (1.0 hour)
@@ -57,8 +63,15 @@ Created a pdf file with a graph to showcase a complex example of something the d
 ### From 18:00 to 19:00 EST (1.0 hours)
 Created a few sample files to showcase the database in the class presentation.
 
-#
+---
 
+### 9/16/2019
+### From 1:10 to 2:10 EST (1.0 hour)
+Created a page in the wiki for the prospectus.
+
+Created and completed the custom sidebar for the wiki.
+
+--- 
 ## Time Tally
 |  Day  | Hours |
 |-------|-------|
@@ -69,4 +82,5 @@ Created a few sample files to showcase the database in the class presentation.
 |  9/10 |  1.0  |
 |  9/12 |  1.0  |
 |  9/15 |  3.0  |
-| Total |  7.5  |
+|  9/16 |  1.0  |
+| Total |  8.5  |
