@@ -28,6 +28,13 @@ Looked at possible solutions to represent a knowledge tree for the backend of ou
 
 **From 09:00 to 11:30 EST (2.5 hours)**
 Worked on the Feasibility study, journal's, and project design.
+#
+
+**9/16/2019**
+
+**From 15:00 to 16:00 EST (1.0 hours)**
+Continued work on the feasibility design.
+#
 
 ## Time Tally
 |  Day  | Hours |
