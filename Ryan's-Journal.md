@@ -43,5 +43,5 @@ Continued work on the feasibility design.
 |  9/1  |  2.0  |
 |  9/9  |  1.0  |
 |  9/11 |  1.0  |
-|  9/16 |  2.5  |
+|  9/16 |  3.5  |
 | Total |  7.5  |
