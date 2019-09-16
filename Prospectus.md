@@ -44,3 +44,5 @@ The frontend will be written in HTML and Javascript made with the React framewor
 - 1.6 Respect privacy
 - 2.4 Accept and provide appropriate professional review
 - 3.5 Create opportunities for members of the organization or group to grow as professionals
+
+[Original copy](https://docs.google.com/document/d/1bySGr3P4xEcI3io1pCcDt0iIzYbNZJsPIEDmqkgh7Cg/edit?usp=sharing)
