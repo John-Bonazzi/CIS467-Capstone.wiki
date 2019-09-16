@@ -23,6 +23,12 @@ Researched the usage of Amazon Lex and how we can use it in our project.
 **From 20:30 to 22:30 EST (1.0 hours)**
 Looked at possible solutions to represent a knowledge tree for the backend of our project.
 #
+
+**9/16/2019**
+
+**From 09:00 to 11:30 EST (2.5 hours)**
+Worked on the Feasibility study, journal's, and project design.
+
 ## Time Tally
 |  Day  | Hours |
 |-------|-------|
@@ -30,4 +36,5 @@ Looked at possible solutions to represent a knowledge tree for the backend of ou
 |  9/1  |  2.0  |
 |  9/9  |  1.0  |
 |  9/11 |  1.0  |
-| Total |  5.0  |
+|  9/16 |  2.5  |
+| Total |  7.5  |
