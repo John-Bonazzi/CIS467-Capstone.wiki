@@ -79,6 +79,12 @@ Worked on the Feasibility study's report.
 
 ---
 
+### 9/18/2019
+### From 16:30 to 17:00 EST (0.5 hours)
+Meeting with the group to discuss possible database options, and to define the future sprints.
+
+---
+
 ## Time Tally
 |  Day  | Hours |
 |-------|-------|
@@ -91,4 +97,5 @@ Worked on the Feasibility study's report.
 |  9/15 |  3.0  |
 |  9/16 |  1.0  |
 |  9/17 |  1.0  |
-| Total |  9.5  |
+|  9/18 |  0.5  |
+| Total | 10.0  |
