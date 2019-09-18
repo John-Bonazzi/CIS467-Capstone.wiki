@@ -48,6 +48,7 @@ The original requirements asked for a system that could base the answers on an a
 In this example, the final solution “CIS 163” requires experience in programming and knowledge of Java from the user. The structure we are planning on using is based on “tags”, keywords associated with the solutions, the questions and their answers. Before diving into how the database will work, it is important to define some words used in the database:
 - Solutions: the set of elements that the system uses to choose the final result to display to the user.
 - Questions: the body of the survey that will give the system the data necessary to decide a solution to show the user.
+
 The first things that the database needs are the solutions: to each solution a varying number of tags are associated with a numeric value. After at least one solution has been created, the system will allow for the creation of questions: when a question is made, the system will ask for the possible answers, and to associate at least one tag to the answer.
 The questions will be manually organized in levels, representing the depth of a three, so that a question of level 1 can only be followed up by a question of level 2, and so forth.
 Once the user selects an answer, the tags associated with that answer are stored and used to decide the next question as the question whose tags best match the tags stored for the user.
