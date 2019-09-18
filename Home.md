@@ -1,9 +1,10 @@
 Welcome to the CIS467-Capstone wiki!
 
 The wiki contains this home page with links to the various files and steps in the project. At the end of the wiki, you will find a link to a page, for each person in the group, to use as a personal journal describing their activity throughout the project.
-#
+---
 ## [Prospectus](https://github.com/GionataB/CIS467-Capstone/wiki/Prospectus)
-#
+## [Feasibility Study](https://github.com/GionataB/CIS467-Capstone/wiki/Feasibility-Study)
+---
 The journals in this wiki are:
 
 [Gionata's journal](https://github.com/GionataB/CIS467-Capstone/wiki/Gionata's-Journal)
