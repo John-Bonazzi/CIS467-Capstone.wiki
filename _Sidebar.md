@@ -7,6 +7,9 @@
 - [Project Description](https://github.com/GionataB/CIS467-Capstone/wiki/Prospectus#project-description)
 - [Google Doc version](https://docs.google.com/document/d/1bySGr3P4xEcI3io1pCcDt0iIzYbNZJsPIEDmqkgh7Cg/edit?usp=sharing)
 ### [Feasibility study](https://github.com/GionataB/CIS467-Capstone/wiki/Feasibility-Study)
+- [Project Description](https://github.com/GionataB/CIS467-Capstone/wiki/Feasibility-Study#project-description)
+- [Architecture](https://github.com/GionataB/CIS467-Capstone/wiki/Feasibility-Study#architecture)
+- [Organization](https://github.com/GionataB/CIS467-Capstone/wiki/Feasibility-Study#organization)
 - [Google Doc version](https://docs.google.com/document/d/1WWi6HeytuWCTvHyRKxLzBktV_HdJF5OJDPMc-c84LP8/edit?usp=sharing)
 
 ## Journals
