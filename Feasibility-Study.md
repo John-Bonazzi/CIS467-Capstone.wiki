@@ -1,7 +1,7 @@
 # Team GVSU Chat Bot
 Clay N., Gionata B., Ryan E.
 
-# Project Overview
+# Project Description
 
 ## Overview
 
