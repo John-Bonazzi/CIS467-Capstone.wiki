@@ -74,7 +74,7 @@ As mentioned in our code structure and management we will test in the normal agi
 
 ### Web-app
 
-We will be creating a web-app interface to have users enter input to our program and receive feedback on. We will be developing a single page web-app created with React. The web-app will resemble a text chat over mobile and when applied to a mobile interface will look very similar to a messaging app. The goal at the end of the web-app development is to transform it into a wordpress plug in, or a hosted server wordpress’ rest API can receive information from. Hopefully the CIS department will then be able to use our wordpress plug in to attatch the web-app to cis.gvsu.edu
+We will be creating a web-app interface to have users enter input to our program and receive feedback on. We will be developing a single page web-app created with React. The web-app will resemble a text chat over mobile and when applied to a mobile interface will look very similar to a messaging app. The goal at the end of the web-app development is to transform it into a Wordpress plug in, or a hosted server Wordpress’ rest API can receive information from. Hopefully the CIS department will then be able to use our Wordpress plug in to attach the web-app to cis.gvsu.edu
 
 ### Database
 
@@ -93,7 +93,7 @@ I will be working on the database and data manipulation part of the project, whi
 
 ### Ryan
 
-I will primarily be working on the integration between the front-end and the backend and the implementation of any necessary external libraries. I will work heavily with Gionatta with the backend while assisting Clay with any necessary parts of the front end.
+I will primarily be working on the integration between the front-end and the backend and the implementation of any necessary external libraries. I will work heavily with Gionata with the backend while assisting Clay with any necessary parts of the front end.
 
 ## Deliverables and Milestones
 
@@ -104,3 +104,5 @@ Note: we have a meeting Wednesday, the 18th during class time to discuss deliver
 ### Sprint 2
 
 ### Sprint 3
+
+[Original copy](https://docs.google.com/document/d/1WWi6HeytuWCTvHyRKxLzBktV_HdJF5OJDPMc-c84LP8/edit?usp=sharing)
