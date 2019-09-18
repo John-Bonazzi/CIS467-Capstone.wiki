@@ -72,6 +72,13 @@ Created a page in the wiki for the prospectus.
 Created and completed the custom sidebar for the wiki.
 
 --- 
+
+### 9/17/2019
+### From 22:30 to 23:30 EST (1.0 hour)
+Worked on the Feasibility study's report.
+
+---
+
 ## Time Tally
 |  Day  | Hours |
 |-------|-------|
@@ -83,4 +90,5 @@ Created and completed the custom sidebar for the wiki.
 |  9/12 |  1.0  |
 |  9/15 |  3.0  |
 |  9/16 |  1.0  |
-| Total |  8.5  |
+|  9/17 |  1.0  |
+| Total |  9.5  |
