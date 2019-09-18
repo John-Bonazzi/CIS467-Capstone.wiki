@@ -1,5 +1,7 @@
-## Team GVSU Chat Bot
+# Team GVSU Chat Bot
 Clay N., Gionata B., Ryan E.
+
+# Project Overview
 
 ## Overview
 
@@ -27,6 +29,8 @@ Documentation for the project will be done in two versions: Google Drive files a
 Google Drive files will be the first version we work on, as the team can work on them simultaneously. Once the Google Docs are done, they will be slowly converted to Markdown and added as pages to the wiki.
 The reason we want to have a Markdown version as well is so that the whole documentation can be found in a single space, the GitHub Wiki section.
 For each document in the Wiki, a link to the original Google Doc will be provided.
+
+# Architecture
 
 ## Overall Architecture
 
@@ -81,6 +85,8 @@ We will be creating a web-app interface to have users enter input to our program
 
 The challenge we encountered in the database part of the project was how to represent a complex, non-binary tree where questions and solutions are based on more than one answer. We wanted to make a system that does not require us to store every single answer the user gives and compare all of them each time a new question, or a solution, is chosen. We think we reached a good point with the system described in the database part of this study.
 However, we want to add that during the in-class presentation on Monday, the 16th we received a lot of feedback. Specifically, the fact that using JSON files could become a bottleneck in the system, and that we should look into some other nonSQL database (one student advised to look into MongoDB for example). While we listened to the feedback, we have not reached a conclusion as a group as to whether rethink the database part or not.
+
+# Organization
 
 ## Division of Labor
 
