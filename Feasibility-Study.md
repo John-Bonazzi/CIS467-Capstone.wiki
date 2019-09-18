@@ -104,12 +104,20 @@ I will primarily be working on the integration between the front-end and the bac
 
 ## Deliverables and Milestones
 
-Note: we have a meeting Wednesday, the 18th during class time to discuss deliverables and sprints, and to come up with a clearly defined plan.
-
 ### Sprint 1
+
+- Basic web interface to display a chat box
+- Diving into mongoDB as possible database replacement.
 
 ### Sprint 2
 
+- Host the website on a public domain.
+- Set up the database
+- Convert the program as a plug in (possibly Wordpress)
+- Have a demo ready to showcase different types of user inputs.
+
 ### Sprint 3
+
+- Integration testing
 
 [Original copy](https://docs.google.com/document/d/1WWi6HeytuWCTvHyRKxLzBktV_HdJF5OJDPMc-c84LP8/edit?usp=sharing)
