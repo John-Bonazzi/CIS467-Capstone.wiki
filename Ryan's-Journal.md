@@ -35,6 +35,11 @@ Worked on the Feasibility study, journal's, and project design.
 **From 15:00 to 16:00 EST (1.0 hours)**
 Continued work on the feasibility design.
 #
+**9/18/2019**
+
+**From 08:00 to 08:30 EST (0.5 hours)**
+Continued work on the feasibility study. it is very close to completion by now
+#
 
 ## Time Tally
 |  Day  | Hours |
@@ -44,4 +49,5 @@ Continued work on the feasibility design.
 |  9/9  |  1.0  |
 |  9/11 |  1.0  |
 |  9/16 |  3.5  |
-| Total |  8.5  |
+|  9/18 |  0.5  |
+| Total |  9.0  |
