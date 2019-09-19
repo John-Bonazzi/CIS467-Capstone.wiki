@@ -85,6 +85,16 @@ Meeting with the group to discuss possible database options, and to define the f
 
 ---
 
+### 9/19/2019
+### From 14:30 to 15:30 EST (1.0 hour)
+Overview of MongoDB, creation of an account and looked at the services provided and their price.
+
+Looked at MongoDB documentation.
+
+Set up a MongoDB cluster.
+
+---
+
 ## Time Tally
 |  Day  | Hours |
 |-------|-------|
@@ -98,4 +108,5 @@ Meeting with the group to discuss possible database options, and to define the f
 |  9/16 |  1.0  |
 |  9/17 |  1.0  |
 |  9/18 |  0.5  |
-| Total | 10.0  |
+|  9/19 |  1.0  |
+| Total | 11.0  |
