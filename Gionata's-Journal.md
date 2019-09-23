@@ -95,6 +95,16 @@ Set up a MongoDB cluster.
 
 ---
 
+### 9/23/2019
+### From 11:30 to 12:00 EST (0.5 hours)
+Followed MongoDB documentation to set up a connection with Compass.
+
+Set up MongoDB Compass, the GUI that allows to insert and read elements in a MongoDB database.
+
+Created a database and tested it by inserting one element.
+
+---
+
 ## Time Tally
 |  Day  | Hours |
 |-------|-------|
@@ -109,4 +119,5 @@ Set up a MongoDB cluster.
 |  9/17 |  1.0  |
 |  9/18 |  0.5  |
 |  9/19 |  1.0  |
-| Total | 11.0  |
+|  9/23 |  0.5  |
+| Total | 11.5  |
