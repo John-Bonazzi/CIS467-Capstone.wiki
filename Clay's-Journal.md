@@ -1,10 +1,54 @@
-### 9/3/2019
-### From 8:00 to 10:00 EST (2 hours)
+CIS Capstone Journal
+
+**9/03/2019**
+
+** From 8:00 to 10:00 EST (2.0 hours) **
 Created prospectus doc and filled a decent portion of it in including project summary, and code of ethics
 # 
+
+**9/09/2019**
+
+**From 20:30 to 22:30 EST (2.0 hours)**
+Researched React, React Bootstrap, and Node.js for use in front end development
+#
+
+**9/11/2019**
+
+**From 20:30 to 22:30 EST (1.0 hours)**
+Researched linking a database to a React web app
+#
+
+**9/14/2019**
+
+**From 20:30 to 22:30 EST (4.0 hours)**
+Created a basic web app with simply a background that could be hosted to Localhost
+#
+
+**9/16/2019**
+
+**From 09:00 to 11:30 EST (2.5 hours)**
+Worked on feasibility report, filled in all front end related information and the section for my personal workload. Researched connecting a React Web app with Wordpress
+#
+
+**9/16/2019**
+
+**From 15:00 to 16:00 EST (1.0 hours)**
+Created feasibility report slideshow, finished up my portion of feasibility report.  
+#
+**9/18/2019**
+
+**From 08:00 to 08:30 EST (0.5 hours)**
+Added a grid and new class to front end, attempted to build and host on public domain but failed.
+#
 
 ## Time Tally
 |  Day  | Hours |
 |-------|-------|
-|  9/03 |   2   |
-| Total |   2   |
+|  9/3  |  2.0  |
+|  9/9  |  2.0  |
+|  9/11 |  1.0  |
+|  9/14 |  4.0  |
+|  9/16 |  3.5  |
+|  9/18 |  0.5  |
+| Total |  13.0 |
+
