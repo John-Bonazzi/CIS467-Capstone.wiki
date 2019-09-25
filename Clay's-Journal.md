@@ -41,6 +41,12 @@ Created feasibility report slideshow, finished up my portion of feasibility repo
 Added a grid and new class to front end, attempted to build and host on public domain but failed.
 #
 
+**9/25/2019**
+
+**From 02:00 to 05:00 EST (3 hours)**
+Researched new styling library, material-ui for React. Created dialog box on page with the new library.
+#
+
 ## Time Tally
 |  Day  | Hours |
 |-------|-------|
@@ -50,5 +56,6 @@ Added a grid and new class to front end, attempted to build and host on public d
 |  9/14 |  4.0  |
 |  9/16 |  3.5  |
 |  9/18 |  0.5  |
-| Total |  13.0 |
+|  9/25 |  3.0  |
+| Total |  16.0 |
 
