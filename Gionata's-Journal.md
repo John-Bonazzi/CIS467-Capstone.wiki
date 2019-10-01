@@ -105,6 +105,20 @@ Created a database and tested it by inserting one element.
 
 ---
 
+### 9/29/2019
+### From 15:00 to 16:00 EST (1.0 hour)
+Began creating some types of questions as database items.
+
+Started looking into how to store JavaScript code in a database item.
+
+---
+
+### 10/01/2019
+### From 14:30 to 15:30 EST (1.0 hour)
+Worked on the Sprint 1 report.
+
+---
+
 ## Time Tally
 |  Day  | Hours |
 |-------|-------|
@@ -120,4 +134,6 @@ Created a database and tested it by inserting one element.
 |  9/18 |  0.5  |
 |  9/19 |  1.0  |
 |  9/23 |  0.5  |
-| Total | 11.5  |
+|  9/29 |  1.0  |
+| 10/01 |  1.0  |
+| Total | 13.5  |
