@@ -12,6 +12,9 @@
 - [Organization](https://github.com/GionataB/CIS467-Capstone/wiki/Feasibility-Study#organization)
 - [Google Doc version](https://docs.google.com/document/d/1WWi6HeytuWCTvHyRKxLzBktV_HdJF5OJDPMc-c84LP8/edit?usp=sharing)
 
+## Sprints
+### [Sprint 1](https://docs.google.com/document/d/1ZLHYPO67bq71oeeDR7o0JJqUtVwOrerxXvnae8qWOZY/edit?usp=sharing)
+
 ## Journals
 * [Clay Negen](https://github.com/GionataB/CIS467-Capstone/wiki/Clay's-Journal)
 * [Gionata Bonazzi](https://github.com/GionataB/CIS467-Capstone/wiki/Gionata's-Journal)
