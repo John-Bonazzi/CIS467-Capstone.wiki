@@ -14,7 +14,7 @@
 
 ## Sprints
 ### [Sprint 1](https://github.com/GionataB/CIS467-Capstone/wiki/Sprint-1)
-- [Intended Progress](https://github.com/GionataB/CIS467-Capstone/wiki/Sprint-1#intended-progres)
+- [Intended Progress](https://github.com/GionataB/CIS467-Capstone/wiki/Sprint-1#intended-progress)
 - [Problems Encountered](https://github.com/GionataB/CIS467-Capstone/wiki/Sprint-1#problems-encountered)
 - [Burn Down Chart](https://github.com/GionataB/CIS467-Capstone/wiki/Sprint-1#update-of-burn-down-chart)
 - [Conclusion](https://github.com/GionataB/CIS467-Capstone/wiki/Sprint-1#conclusion)
