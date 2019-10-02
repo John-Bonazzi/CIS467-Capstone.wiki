@@ -13,7 +13,12 @@
 - [Google Doc version](https://docs.google.com/document/d/1WWi6HeytuWCTvHyRKxLzBktV_HdJF5OJDPMc-c84LP8/edit?usp=sharing)
 
 ## Sprints
-### [Sprint 1](https://docs.google.com/document/d/1ZLHYPO67bq71oeeDR7o0JJqUtVwOrerxXvnae8qWOZY/edit?usp=sharing)
+### [Sprint 1](https://github.com/GionataB/CIS467-Capstone/wiki/Sprint-1)
+- [Intended Progress](https://github.com/GionataB/CIS467-Capstone/wiki/Sprint-1#intended-progres)
+- [Problems Encountered](https://github.com/GionataB/CIS467-Capstone/wiki/Sprint-1#problems-encountered)
+- [Burn Down Chart](https://github.com/GionataB/CIS467-Capstone/wiki/Sprint-1#update-of-burn-down-chart)
+- [Conclusion](https://github.com/GionataB/CIS467-Capstone/wiki/Sprint-1#conclusion)
+- [Google Doc version](https://docs.google.com/document/d/1ZLHYPO67bq71oeeDR7o0JJqUtVwOrerxXvnae8qWOZY/edit?usp=sharing)
 
 ## Journals
 * [Clay Negen](https://github.com/GionataB/CIS467-Capstone/wiki/Clay's-Journal)
