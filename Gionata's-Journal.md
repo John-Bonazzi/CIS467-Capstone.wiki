@@ -119,6 +119,12 @@ Worked on the Sprint 1 report.
 
 ---
 
+### 10/02/2019
+### From 14:10 to 14:40 EST (0.5 hours)
+Created a wiki page for the Sprint 1 report.
+
+Modified wiki sidebar to reflect the changes.
+
 ## Time Tally
 |  Day  | Hours |
 |-------|-------|
@@ -136,4 +142,5 @@ Worked on the Sprint 1 report.
 |  9/23 |  0.5  |
 |  9/29 |  1.0  |
 | 10/01 |  1.0  |
-| Total | 13.5  |
+| 10/02 |  0.5  |
+| Total | 14.0  |
