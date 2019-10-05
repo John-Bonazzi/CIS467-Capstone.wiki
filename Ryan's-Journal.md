@@ -50,10 +50,15 @@ Met with the professor to go over the project expectations
 **From 04:00 to 05:00 EST (1.0 hours)**
 Started research into writing Javascript and connecting with a database
 #
-**9/20/2019**
+**9/30/2019**
 
 **From 10:00 to 11:00 EST (1.0 hours)**
 Continued practice on using JSON inside of javascript 
+#
+**10/01/2019**
+
+**From 10:00 to 11:00 EST (0.5 hours)**
+Worked on sprint 1 report
 #
 **10/02/2019**
 
@@ -73,5 +78,6 @@ Worked on connecting Javascript inside HTML. Practiced connecting front and back
 |  9/23 |  1.0  |
 |  9/27 |  1.0  |
 |  9/30 |  1.0  |
+|  10/1 |  0.5  |
 |  10/2 |  1.0  |
-| Total |  13.0  |
+| Total |  13.5 |
