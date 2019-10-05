@@ -40,6 +40,26 @@ Continued work on the feasibility design.
 **From 08:00 to 08:30 EST (0.5 hours)**
 Continued work on the feasibility study. it is very close to completion by now
 #
+**9/23/2019**
+
+**From 04:00 to 05:00 EST (1.0 hours)**
+Met with the professor to go over the project expectations
+#
+**9/27/2019**
+
+**From 04:00 to 05:00 EST (1.0 hours)**
+Started research into writing Javascript and connecting with a database
+#
+**9/20/2019**
+
+**From 10:00 to 11:00 EST (1.0 hours)**
+Continued practice on using JSON inside of javascript 
+#
+**10/02/2019**
+
+**From 10:00 to 11:00 EST (1.0 hours)**
+Worked on connecting Javascript inside HTML. Practiced connecting front and backend. 
+#
 
 ## Time Tally
 |  Day  | Hours |
@@ -50,4 +70,8 @@ Continued work on the feasibility study. it is very close to completion by now
 |  9/11 |  1.0  |
 |  9/16 |  3.5  |
 |  9/18 |  0.5  |
-| Total |  9.0  |
+|  9/23 |  1.0  |
+|  9/27 |  1.0  |
+|  9/30 |  1.0  |
+|  10/2 |  1.0  |
+| Total |  13.0  |
