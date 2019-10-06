@@ -125,11 +125,30 @@ Created a wiki page for the Sprint 1 report.
 
 Modified wiki sidebar to reflect the changes.
 
+---
+
+### 10/3/2019 to 10/5/2019
+A few days break from the project to catch up with other coursework. Nothing at all has been done about the project in this timeframe.
+
+---
+
+### 10/06/2019
+### From 14:00 to 15:00 EST (1.0 hour)
+Looked how to pull "code" type items stored in mongoDB collections.
+
+Started to look into Node.js and how to connect a server-side app to mongoDB.
+
+The idea is to create an app to read and show the database's collections.
+
+Such app will be the foundation of the final backend application.
+
+---
+
 ## Time Tally
 |  Day  | Hours |  Day  | Hours |  Day  | Hours |  Day  | Hours |
 |-------|-------|-------|-------|-------|-------|-------|-------|
 |  8/28 |  1.0  |  8/29 |  0.5  |  9/03 |  0.5  |  9/08 |  0.5  |
 |  9/10 |  1.0  |  9/12 |  1.0  |  9/15 |  3.0  |  9/16 |  1.0  |
 |  9/17 |  1.0  |  9/18 |  0.5  |  9/19 |  1.0  |  9/23 |  0.5  |
-|  9/29 |  1.0  | 10/01 |  1.0  | 10/02 |  0.5  |
+|  9/29 |  1.0  | 10/01 |  1.0  | 10/02 |  0.5  | 10/06 |  1.0  |
 | Total | 14.0  |
