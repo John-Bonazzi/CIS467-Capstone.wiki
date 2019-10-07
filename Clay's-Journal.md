@@ -47,6 +47,18 @@ Added a grid and new class to front end, attempted to build and host on public d
 Researched new styling library, material-ui for React. Created dialog box on page with the new library.
 #
 
+**10/04/2019**
+
+**From 02:00 to 02:30 EST (0.5 Hours)**
+Met with professor Englesma to discuss possibilities of adding wordpress plug in to cis.gvsu.edu
+#
+
+**10/07/2019**
+
+**From 08:00 to 10:30 EST (2 Hours)**
+Watched tutorials on React, React-bootstrap, and Node.js to better understand my stack and my goal
+#
+
 ## Time Tally
 |  Day  | Hours |
 |-------|-------|
@@ -57,5 +69,7 @@ Researched new styling library, material-ui for React. Created dialog box on pag
 |  9/16 |  3.5  |
 |  9/18 |  0.5  |
 |  9/25 |  3.0  |
-| Total |  16.0 |
+| 10/04 |  0.5  |
+| 10/06 |  2.0  |
+| Total |  18.5 |
 
