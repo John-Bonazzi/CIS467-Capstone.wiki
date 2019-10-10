@@ -144,6 +144,13 @@ Such app will be the foundation of the final backend application.
 
 ---
 
+### 10/10/2019
+### From 0:00 to 2:00 EST (2.0 hours)
+Worked on the backend
+
+### From 15:45 to 16:45 EST (1.0 hour)
+Worked on the backend
+
 ## Time Tally
 |  Day  | Hours |  Day  | Hours |  Day  | Hours |  Day  | Hours |
 |-------|-------|-------|-------|-------|-------|-------|-------|
@@ -151,4 +158,5 @@ Such app will be the foundation of the final backend application.
 |  9/10 |  1.0  |  9/12 |  1.0  |  9/15 |  3.0  |  9/16 |  1.0  |
 |  9/17 |  1.0  |  9/18 |  0.5  |  9/19 |  1.0  |  9/23 |  0.5  |
 |  9/29 |  1.0  | 10/01 |  1.0  | 10/02 |  0.5  | 10/06 |  1.0  |
-| Total | 14.0  |
+| 10/10 |  3.0  |
+| Total | 17.0  |
