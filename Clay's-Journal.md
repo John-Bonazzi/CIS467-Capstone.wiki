@@ -59,10 +59,22 @@ Met with professor Englesma to discuss possibilities of adding wordpress plug in
 Watched tutorials on React, React-bootstrap, and Node.js to better understand my stack and my goal
 #
 
+**10/09/2019**
+
+**From 12:00 to 1:00 EST (1 Hour)**
+Created a temporary MongoDB to work with. This is for testing connecting the front end to a database through MongoDB.
+#
+
 **10/10/2019**
 
 **From 10:00 to 6:00 EST (8 Hours)**
 Recreated entire front end to connect with database. Created a backed in the web app to query the database. Implemented Redux to handle state management 
+#
+
+**10/13/2019**
+
+**From 10:00 to 12:00 EST (2 Hours)**
+Researched connecting UI to database. Researched hosting a full stack application through Heroku
 #
 
 ## Time Tally
@@ -77,6 +89,8 @@ Recreated entire front end to connect with database. Created a backed in the web
 |  9/25 |  3.0  |
 | 10/04 |  0.5  |
 | 10/06 |  2.0  |
+| 10/09 |  1.0  |
 | 10/10 |  8.0  |
-| Total |  26.5 |
+| 10/10 |  2.0  |
+| Total |  29.5 |
 
