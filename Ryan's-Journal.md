@@ -65,6 +65,22 @@ Worked on sprint 1 report
 **From 10:00 to 11:00 EST (1.0 hours)**
 Worked on connecting Javascript inside HTML. Practiced connecting front and backend. 
 #
+**10/04/2019**
+
+**From 3:00 to 05:00 EST (2.0 hours)**
+Practice connecting Javascript to the front end using scripts.
+#
+**10/09/2019**
+
+**From 3:00 to 05:00 EST (1.0 hours)**
+Practice using node.js and how React works  
+#
+**10/13/2019**
+
+**From 12:00 to 03:00 EST (3.0 hours)**
+Practice connecting Javascript to a database like Firebase or Mongo. Looked into user authentication
+#
+
 
 ## Time Tally
 |  Day  | Hours |
@@ -80,4 +96,7 @@ Worked on connecting Javascript inside HTML. Practiced connecting front and back
 |  9/30 |  1.0  |
 |  10/1 |  0.5  |
 |  10/2 |  1.0  |
-| Total |  13.5 |
+|  10/4 |  2.0  |
+|  10/9 |  1.0  |
+|  10/13|  3.0  |
+| Total |  19.5 |
