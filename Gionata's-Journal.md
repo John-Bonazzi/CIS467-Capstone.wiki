@@ -151,6 +151,16 @@ Worked on the backend
 ### From 15:45 to 16:45 EST (1.0 hour)
 Worked on the backend
 
+---
+
+### 10/19/2019
+### From 22:30 to 23:30 EST (1.0 hour)
+Integrated Express in the backend.
+
+Used npm to create and manage dependencies on the project.
+
+---
+
 ## Time Tally
 |  Day  | Hours |  Day  | Hours |  Day  | Hours |  Day  | Hours |
 |-------|-------|-------|-------|-------|-------|-------|-------|
@@ -158,5 +168,5 @@ Worked on the backend
 |  9/10 |  1.0  |  9/12 |  1.0  |  9/15 |  3.0  |  9/16 |  1.0  |
 |  9/17 |  1.0  |  9/18 |  0.5  |  9/19 |  1.0  |  9/23 |  0.5  |
 |  9/29 |  1.0  | 10/01 |  1.0  | 10/02 |  0.5  | 10/06 |  1.0  |
-| 10/10 |  3.0  |
-| Total | 17.0  |
+| 10/10 |  3.0  | 10/19 |  1.0  |
+| Total | 18.0  |
