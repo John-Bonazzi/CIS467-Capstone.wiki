@@ -161,6 +161,14 @@ Used npm to create and manage dependencies on the project.
 
 ---
 
+### 10/20/2019
+### From 14:00 to 15:00 EST (1.0 hour)
+Learning how to handle requests and responses in the backend server.
+
+Testing the server's request/response functionality with a simple frontend that uses Fetch to make requests.
+
+---
+
 ## Time Tally
 |  Day  | Hours |  Day  | Hours |  Day  | Hours |  Day  | Hours |
 |-------|-------|-------|-------|-------|-------|-------|-------|
@@ -168,5 +176,5 @@ Used npm to create and manage dependencies on the project.
 |  9/10 |  1.0  |  9/12 |  1.0  |  9/15 |  3.0  |  9/16 |  1.0  |
 |  9/17 |  1.0  |  9/18 |  0.5  |  9/19 |  1.0  |  9/23 |  0.5  |
 |  9/29 |  1.0  | 10/01 |  1.0  | 10/02 |  0.5  | 10/06 |  1.0  |
-| 10/10 |  3.0  | 10/19 |  1.0  |
-| Total | 18.0  |
+| 10/10 |  3.0  | 10/19 |  1.0  | 10/20 |  1.0  |
+| Total | 19.0  |
