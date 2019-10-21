@@ -80,6 +80,11 @@ Practice using node.js and how React works
 **From 12:00 to 03:00 EST (3.0 hours)**
 Practice connecting Javascript to a database like Firebase or Mongo. Looked into user authentication
 #
+**10/18/2019**
+
+**From 10:00 to 12:00 EST (2.0 hours)**
+Look into submitted code and how to modify the current structure to support a more defined admin page. 
+#
 
 
 ## Time Tally
@@ -99,4 +104,5 @@ Practice connecting Javascript to a database like Firebase or Mongo. Looked into
 |  10/4 |  2.0  |
 |  10/9 |  1.0  |
 |  10/13|  3.0  |
-| Total |  19.5 |
+|  10/18|  2.0  |
+| Total |  21.5 |
