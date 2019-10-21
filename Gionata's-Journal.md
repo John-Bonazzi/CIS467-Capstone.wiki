@@ -169,6 +169,12 @@ Testing the server's request/response functionality with a simple frontend that 
 
 ---
 
+### 10/21/2019
+### From 23:30 to 0:00 (10/22) EST (0.5 hours)
+Set up a work environment for developing the backend, after collecting enough resources and tutorials.
+
+---
+
 ## Time Tally
 |  Day  | Hours |  Day  | Hours |  Day  | Hours |  Day  | Hours |
 |-------|-------|-------|-------|-------|-------|-------|-------|
@@ -176,5 +182,5 @@ Testing the server's request/response functionality with a simple frontend that 
 |  9/10 |  1.0  |  9/12 |  1.0  |  9/15 |  3.0  |  9/16 |  1.0  |
 |  9/17 |  1.0  |  9/18 |  0.5  |  9/19 |  1.0  |  9/23 |  0.5  |
 |  9/29 |  1.0  | 10/01 |  1.0  | 10/02 |  0.5  | 10/06 |  1.0  |
-| 10/10 |  3.0  | 10/19 |  1.0  | 10/20 |  1.0  |
-| Total | 19.0  |
+| 10/10 |  3.0  | 10/19 |  1.0  | 10/20 |  1.0  | 10/21 |  0.5  |
+| Total | 19.5  |
