@@ -172,6 +172,16 @@ Set up a work environment for developing the backend, after collecting enough re
 
 ---
 
+### 10/21/2019
+### From 21:00 to 22:30 EST (1.5 hours)
+Created a backend branch, and made the first commit.
+
+Cleaned up Clay's code a bit, and used it as a starting point to add my code.
+
+Finally, cleared the clutter on the git repository, deleting a few old branches and deleting files wrongly put in the master branch.
+
+---
+
 ## Time Tally
 |  Day  | Hours |  Day  | Hours |  Day  | Hours |  Day  | Hours |
 |-------|-------|-------|-------|-------|-------|-------|-------|
@@ -179,5 +189,5 @@ Set up a work environment for developing the backend, after collecting enough re
 |  9/10 |  1.0  |  9/12 |  1.0  |  9/15 |  3.0  |  9/16 |  1.0  |
 |  9/17 |  1.0  |  9/18 |  0.5  |  9/19 |  1.0  |  9/23 |  0.5  |
 |  9/29 |  1.0  | 10/01 |  1.0  | 10/02 |  0.5  | 10/06 |  1.0  |
-| 10/10 |  3.0  | 10/19 |  1.0  | 10/20 |  1.5  |
-| Total | 19.5  |
+| 10/10 |  3.0  | 10/19 |  1.0  | 10/20 |  1.5  | 10/21 |  1.5  |
+| Total | 21.0  |
