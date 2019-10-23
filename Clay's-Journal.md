@@ -95,6 +95,12 @@ Connected the UI to the database, completed full stack
 Finally got code correctly pushed to github under own development branch
 #
 
+**10/23/2019**
+
+**From 3:00 to 4:00 EST (1 Hour)**
+Created Floating Action Button
+#
+
 ## Time Tally
 |  Day  | Hours |
 |-------|-------|
@@ -113,5 +119,6 @@ Finally got code correctly pushed to github under own development branch
 | 10/16 |  3.0  |
 | 10/17 |  2.0  |
 | 10/23 |  0.5  |
-| Total |  35.5 |
+| 10/23 |  1.0  |
+| Total |  36.5 |
 
