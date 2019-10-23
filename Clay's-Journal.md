@@ -110,6 +110,8 @@ Finally got code correctly pushed to github under own development branch
 | 10/09 |  1.0  |
 | 10/10 |  8.0  |
 | 10/13 |  2.0  |
-| 10/13 |  2.0  |
-| Total |  29.5 |
+| 10/16 |  3.0  |
+| 10/17 |  2.0  |
+| 10/23 |  0.5  |
+| Total |  35.5 |
 
