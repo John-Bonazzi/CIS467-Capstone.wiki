@@ -77,6 +77,24 @@ Recreated entire front end to connect with database. Created a backed in the web
 Researched connecting UI to database. Researched hosting a full stack application through Heroku
 #
 
+**10/16/2019**
+
+**From 5:00 to 8:00 EST (3 Hours)**
+Spent an incredible amount of time attempting to get the full stack application pushed to GitHub correctly
+#
+
+**10/17/2019**
+
+**From 8:00 to 10:00 EST (2 Hours)**
+Connected the UI to the database, completed full stack 
+#
+
+**10/23/2019**
+
+**From 2:00 to 2:30 EST (0.5 Hours)**
+Finally got code correctly pushed to github under own development branch
+#
+
 ## Time Tally
 |  Day  | Hours |
 |-------|-------|
@@ -91,6 +109,7 @@ Researched connecting UI to database. Researched hosting a full stack applicatio
 | 10/06 |  2.0  |
 | 10/09 |  1.0  |
 | 10/10 |  8.0  |
-| 10/10 |  2.0  |
+| 10/13 |  2.0  |
+| 10/13 |  2.0  |
 | Total |  29.5 |
 
