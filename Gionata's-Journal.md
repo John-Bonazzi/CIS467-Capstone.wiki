@@ -182,6 +182,10 @@ Finally, cleared the clutter on the git repository, deleting a few old branches 
 
 ---
 
+### 10/23/2019
+### From 13:30 to 14:30 EST (1.0 hour)
+Defined a schema for the database, with some enforcing rules using mongoose.
+
 ## Time Tally
 |  Day  | Hours |  Day  | Hours |  Day  | Hours |  Day  | Hours |
 |-------|-------|-------|-------|-------|-------|-------|-------|
@@ -190,4 +194,5 @@ Finally, cleared the clutter on the git repository, deleting a few old branches 
 |  9/17 |  1.0  |  9/18 |  0.5  |  9/19 |  1.0  |  9/23 |  0.5  |
 |  9/29 |  1.0  | 10/01 |  1.0  | 10/02 |  0.5  | 10/06 |  1.0  |
 | 10/10 |  3.0  | 10/19 |  1.0  | 10/20 |  1.5  | 10/21 |  1.5  |
-| Total | 21.0  |
+| 10/23 |  1.0  |
+| Total | 22.0  |
