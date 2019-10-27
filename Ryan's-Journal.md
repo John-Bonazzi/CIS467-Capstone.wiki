@@ -95,7 +95,11 @@ Catch up on React and begin to separate admin and front end
 **From 10:00 to 2:00 EST (1.0 hours)**
 Work on running app locally
 #
+**10/27/2019**
 
+**From 10:00 to 2:00 EST (1.0 hours)**
+Add to client folder
+#
 
 ## Time Tally
 |  Day  | Hours |
