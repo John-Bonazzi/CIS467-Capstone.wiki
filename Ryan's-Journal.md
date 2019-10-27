@@ -85,6 +85,16 @@ Practice connecting Javascript to a database like Firebase or Mongo. Looked into
 **From 10:00 to 12:00 EST (2.0 hours)**
 Look into submitted code and how to modify the current structure to support a more defined admin page. 
 #
+**10/22/2019**
+
+**From 10:00 to 2:00 EST (4.0 hours)**
+Catch up on React and begin to separate admin and front end
+#
+**10/23/2019**
+
+**From 10:00 to 2:00 EST (1.0 hours)**
+Work on running app locally
+#
 
 
 ## Time Tally
@@ -105,4 +115,6 @@ Look into submitted code and how to modify the current structure to support a mo
 |  10/9 |  1.0  |
 |  10/13|  3.0  |
 |  10/18|  2.0  |
-| Total |  21.5 |
+|  10/22|  4.0  |
+|  10/23|  1.0  |
+| Total |  26.5 |
