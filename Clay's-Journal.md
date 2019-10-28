@@ -101,6 +101,13 @@ Finally got code correctly pushed to github under own development branch
 Created Floating Action Button
 #
 
+**10/27/2019**
+
+**From 5:00 to 6:00 EST (2 Hours)**
+Researched floating windows and modals for potential use.
+Reformatted database requests to read better with Redux dev tools
+#
+
 ## Time Tally
 |  Day  | Hours |
 |-------|-------|
@@ -120,5 +127,6 @@ Created Floating Action Button
 | 10/17 |  2.0  |
 | 10/23 |  0.5  |
 | 10/23 |  1.0  |
-| Total |  36.5 |
+| 10/27 |  2.0  |
+| Total |  38.5 |
 
