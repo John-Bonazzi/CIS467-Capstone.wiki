@@ -100,6 +100,11 @@ Work on running app locally
 **From 10:00 to 2:00 EST (1.0 hours)**
 Add to client folder
 #
+**10/28/2019**
+
+**From 3:00 to 3:30 EST (0.5 hours)**
+Work on sprint report
+#
 
 ## Time Tally
 |  Day  | Hours |
@@ -122,4 +127,5 @@ Add to client folder
 |  10/22|  4.0  |
 |  10/23|  1.0  |
 |  10/27|  1.0  |
-| Total |  27.5 |
+|  10/28|  0.5  |
+| Total |  28.0 |
