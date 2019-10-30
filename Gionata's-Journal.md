@@ -186,6 +186,23 @@ Finally, cleared the clutter on the git repository, deleting a few old branches 
 ### From 13:30 to 14:30 EST (1.0 hour)
 Defined a schema for the database, with some enforcing rules using mongoose.
 
+---
+
+### 10/29/2019
+### From 15:30 to 16:00 EST (0.5 hours)
+Worked on the sprint 3 report.
+
+### From 23:00 to 0:00 EST (1.0 hour)
+Worked on the communication between backend and frontend.
+
+---
+
+### 10/30/2019
+### From 0:00 to 2:00 EST (2.0 hours)
+Worked on the communication between backend and frontend.
+
+---
+
 ## Time Tally
 |  Day  | Hours |  Day  | Hours |  Day  | Hours |  Day  | Hours |
 |-------|-------|-------|-------|-------|-------|-------|-------|
@@ -194,5 +211,5 @@ Defined a schema for the database, with some enforcing rules using mongoose.
 |  9/17 |  1.0  |  9/18 |  0.5  |  9/19 |  1.0  |  9/23 |  0.5  |
 |  9/29 |  1.0  | 10/01 |  1.0  | 10/02 |  0.5  | 10/06 |  1.0  |
 | 10/10 |  3.0  | 10/19 |  1.0  | 10/20 |  1.5  | 10/21 |  1.5  |
-| 10/23 |  1.0  |
-| Total | 22.0  |
+| 10/23 |  1.0  | 10/29 |  1.5  | 10/30 |  2.0  |
+| Total | 25.5  |
