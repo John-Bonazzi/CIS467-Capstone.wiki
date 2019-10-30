@@ -6,7 +6,9 @@ The wiki contains this home page with links to the various files and steps in th
 
 ### [Prospectus](https://github.com/GionataB/CIS467-Capstone/wiki/Prospectus)
 ### [Feasibility Study](https://github.com/GionataB/CIS467-Capstone/wiki/Feasibility-Study)
-### [Sprint 1](https://docs.google.com/document/d/1ZLHYPO67bq71oeeDR7o0JJqUtVwOrerxXvnae8qWOZY/edit?usp=sharing)
+### [Sprint 1](https://github.com/GionataB/CIS467-Capstone/wiki/Sprint-1)
+### [Sprint 3](https://github.com/GionataB/CIS467-Capstone/wiki/Sprint-3)
+
 
 ---
 The journals in this wiki are:
