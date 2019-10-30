@@ -17,6 +17,14 @@ The answer is a Map data list, the format of a map entry will be Map[“answer�
 
 Much of the work towards the admin front-end has been in coordination with the backend work on the format of the questions that will be inserted into the database. Currently the admin front-end is able to insert items into the database, however the rules for each question are not being enforced yet. Unfortunately, much of the effort for the admin front-end was spent separating the code from the front-end and getting the admin front-end to run on other machines. The progress towards the admin front-end has been good progress, even if most of the work is just trying to get it to fit in with the other pieces of the project.
 
+The front end still has a ways to go in terms of stylizing the components. But the logic is there to pull from our database and edit components based off of that request. I am using redux to manage the state of the entire app as well as each component individually which means we do not have to manually modify our state, but we have to deal with the confusing nature of how action items and reducers affect our store. The intended progress for this sprint on the front end was to have a floating action button with the ability to pull up a modal that sits on the bottom right hand corner of the screen. The button has been created and has the ability to pull up a modal, however for this sprint i was not able to get it to sit in the lower right hand corner of the screen. 
+
+![Button code](https://github.com/GionataB/CIS467-Capstone/blob/Wiki_Files/Button_code.png)
+
+The floating action button component sits in the lower right thanks to importing ‘react-floating-action-button”, we will be studying this code to get our whole container to sit lower right.
+
+![Floating button](https://github.com/GionataB/CIS467-Capstone/blob/Wiki_Files/Frontend_sample.png)
+
 # Problems Encountered
 
 One of the problems we tried to solve is how the communication between frontend and backend takes place. We identified the problem as “what kind of information we need to send to the frontend? What information do we get back from the frontend?”. To solve the problem we had to define a clear schema for the database: in our current schema we defined an element, called a tag, whose value is unique throughout the collection. That makes it possible to use it as a key other than the _id element created by MongoDB. Elements in the database have a data structure that contains the answers: this data structure is a map with the answer as key, and a tag as its value. The tag is just the key used as reference to load the next question. 
@@ -26,8 +34,13 @@ Another problem, that we have not solved yet, is the transition from a webapp to
 
 Issues had arisen with the progress of the admin front end as well. There have been difficulties getting the front end to work on other machines as well as getting all of the code into source control. Most of the work for the admin front end has been focused on differentiating it from the user front-end and getting React to work on more than one machine. Troubles with Git and the inexperience with React has contributed to these hurdles. Even with these difficulties the Sprint goals were reached. 
 
+The main issues encountered in the front end had to do with getting our components to sit in the correct part of the screen as well as ‘float’ if a user scrolled as described in the progress section. I spent many hours attempting to understand how components would have such properties and how to apply them to the rest of my items. Another issue encountered was importing and using icons. As react and server side javascript are new to me, I am continually learning and understanding. However, the use of images and icons continues to escape my understanding.
+
+
 # Project Progress
 Overall the progress of the project is going well. The main change to note is that the official connection of the front-end to the backend has been moved from Sprint 3 to Sprint 4. This will not impact the final deliverable of the project. Also due to the significant progress of Sprint 1 and Sprint 2 towards the front-end, the admin back-end has been changed from a backlog item to something we can currently work on. Ryan has been assigned to this and this work will be tracked as normal. The backend portion of the project is coming along well, and everything should be delivered as per the burn down chart below.
+
+The front end is making slower progress than expected visually, but has exceeded my expectations for how we would connect it to the backend. I am very happy we connected the two before most of the components had been built out so we can correctly format our components for future use.
 
 
 # Update of Burn Down Chart and Future Sprints
