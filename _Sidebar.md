@@ -19,6 +19,12 @@
 - [Burn Down Chart](https://github.com/GionataB/CIS467-Capstone/wiki/Sprint-1#update-of-burn-down-chart)
 - [Conclusion](https://github.com/GionataB/CIS467-Capstone/wiki/Sprint-1#conclusion)
 - [Google Doc version](https://docs.google.com/document/d/1ZLHYPO67bq71oeeDR7o0JJqUtVwOrerxXvnae8qWOZY/edit?usp=sharing)
+### [Sprint 3](https://github.com/GionataB/CIS467-Capstone/wiki/Sprint-3)
+- [Intended Progress](https://github.com/GionataB/CIS467-Capstone/wiki/Sprint-3#intended-progress)
+- [Problems Encountered](https://github.com/GionataB/CIS467-Capstone/wiki/Sprint-3#problems-encountered)
+- [Burn Down Chart](https://github.com/GionataB/CIS467-Capstone/wiki/Sprint-3#update-of-burn-down-chart-and-future-sprints)
+- [Conclusion](https://github.com/GionataB/CIS467-Capstone/wiki/Sprint-3#conclusion)
+- [Google Doc version](https://docs.google.com/document/d/1ZujrWq6ko95TzCoJ6isGk3ahqkNsaD2VVlvqlFUSakg/edit?usp=sharing)
 
 ## Journals
 * [Clay Negen](https://github.com/GionataB/CIS467-Capstone/wiki/Clay's-Journal)
