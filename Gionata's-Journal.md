@@ -225,4 +225,4 @@ The server can now create a database entry from a HTTP POST request. The request
 | 10/10 |  3.0  | 10/19 |  1.0  | 10/20 |  1.5  | 10/21 |  1.5  |
 | 10/23 |  1.0  | 10/29 |  1.5  | 10/30 |  2.0  | 11/04 |  0.5  |
 | 11/5  |  1.0  |
-| Total | 27.0  |
+| Total | 28.0  |
