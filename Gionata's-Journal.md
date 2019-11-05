@@ -203,9 +203,15 @@ Worked on the communication between backend and frontend.
 
 ---
 
-### 11/05/2019
+### 11/04/2019
 ### From 23:30 to 0:00 EST (0.5 hours)
 Updating npm and node, and cleaning the project of unused or redundant modules.
+
+---
+
+### 11/05/2019
+### From 1:00 to 2:00 EST (1.0 hour)
+The server can now create a database entry from a HTTP POST request. The request body has to match the schema. This utility has not been tested yet.
 
 ---
 
@@ -217,5 +223,6 @@ Updating npm and node, and cleaning the project of unused or redundant modules.
 |  9/17 |  1.0  |  9/18 |  0.5  |  9/19 |  1.0  |  9/23 |  0.5  |
 |  9/29 |  1.0  | 10/01 |  1.0  | 10/02 |  0.5  | 10/06 |  1.0  |
 | 10/10 |  3.0  | 10/19 |  1.0  | 10/20 |  1.5  | 10/21 |  1.5  |
-| 10/23 |  1.0  | 10/29 |  1.5  | 10/30 |  2.0  | 11/05 |  0.5  |
-| Total | 26.0  |
+| 10/23 |  1.0  | 10/29 |  1.5  | 10/30 |  2.0  | 11/04 |  0.5  |
+| 11/5  |  1.0  |
+| Total | 27.0  |
