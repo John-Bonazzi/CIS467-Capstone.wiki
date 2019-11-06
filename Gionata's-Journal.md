@@ -213,8 +213,9 @@ Updating npm and node, and cleaning the project of unused or redundant modules.
 ### From 1:00 to 2:00 EST (1.0 hour)
 The server can now create a database entry from a HTTP POST request. The request body has to match the schema. This utility has not been tested yet.
 
----
+### From 22:00 to
 
+---
 ## Time Tally
 |  Day  | Hours |  Day  | Hours |  Day  | Hours |  Day  | Hours |
 |-------|-------|-------|-------|-------|-------|-------|-------|
