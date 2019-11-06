@@ -213,7 +213,12 @@ Updating npm and node, and cleaning the project of unused or redundant modules.
 ### From 1:00 to 2:00 EST (1.0 hour)
 The server can now create a database entry from a HTTP POST request. The request body has to match the schema. This utility has not been tested yet.
 
-### From 22:00 to
+### From 22:00 to 0:00 EST (2.0 hours)
+Renamed variables and files to be clearer.
+
+Added a bit of documentation, and created the wireframe of future methods in the routing files that will be used to implement the remaining REST requests.
+
+Completed the POST request for the admin side of the project, and tested it. The server can now save a database entry that follows the given schema, and can check its constraints.
 
 ---
 ## Time Tally
@@ -225,5 +230,5 @@ The server can now create a database entry from a HTTP POST request. The request
 |  9/29 |  1.0  | 10/01 |  1.0  | 10/02 |  0.5  | 10/06 |  1.0  |
 | 10/10 |  3.0  | 10/19 |  1.0  | 10/20 |  1.5  | 10/21 |  1.5  |
 | 10/23 |  1.0  | 10/29 |  1.5  | 10/30 |  2.0  | 11/04 |  0.5  |
-| 11/5  |  1.0  |
-| Total | 28.0  |
+| 11/5  |  3.0  |
+| Total | 30.0  |
