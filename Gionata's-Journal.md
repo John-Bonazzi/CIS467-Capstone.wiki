@@ -221,6 +221,16 @@ Added a bit of documentation, and created the wireframe of future methods in the
 Completed the POST request for the admin side of the project, and tested it. The server can now save a database entry that follows the given schema, and can check its constraints.
 
 ---
+
+### 11/06/2019
+### From 11:00 to 12:00 EST (1.0 hour)
+Implemented GET request with a query by tag.
+
+Started creating a route for the user, with a similar GET request support.
+
+Both have been tested.
+
+---
 ## Time Tally
 |  Day  | Hours |  Day  | Hours |  Day  | Hours |  Day  | Hours |
 |-------|-------|-------|-------|-------|-------|-------|-------|
@@ -230,5 +240,5 @@ Completed the POST request for the admin side of the project, and tested it. The
 |  9/29 |  1.0  | 10/01 |  1.0  | 10/02 |  0.5  | 10/06 |  1.0  |
 | 10/10 |  3.0  | 10/19 |  1.0  | 10/20 |  1.5  | 10/21 |  1.5  |
 | 10/23 |  1.0  | 10/29 |  1.5  | 10/30 |  2.0  | 11/04 |  0.5  |
-| 11/5  |  3.0  |
-| Total | 30.0  |
+| 11/05 |  3.0  | 11/06 |  1.0  |
+| Total | 31.0  |
