@@ -235,7 +235,7 @@ Finished implementing user GET request and tested it.
 
 Implemented admin DELETE request, not tested.
 
-Closed 
+Closed issue #12 as the user GET request is working.
 
 ---
 ## Time Tally
