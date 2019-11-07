@@ -108,6 +108,19 @@ Researched floating windows and modals for potential use.
 Reformatted database requests to read better with Redux dev tools
 #
 
+**11/03/2019**
+
+**From 12:00 to 2:00 EST (2 Hours)**
+Fixed problem with database not accepting more than one entry because of duplicate keys.
+#
+
+**11/07/2019**
+
+**From 12:00 to 7:00 EST (7 Hours)**
+Created pop up window with react-strap. Added questions and buttons for answers.
+Connected pop up window with floating action button
+#
+
 ## Time Tally
 |  Day  | Hours |
 |-------|-------|
@@ -128,5 +141,7 @@ Reformatted database requests to read better with Redux dev tools
 | 10/23 |  0.5  |
 | 10/23 |  1.0  |
 | 10/27 |  2.0  |
-| Total |  38.5 |
+| 11/03 |  2.0  |
+| 11/07 |  7.0  |
+| Total |  47.5 |
 
