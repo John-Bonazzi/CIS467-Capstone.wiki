@@ -238,6 +238,19 @@ Implemented admin DELETE request, not tested.
 Closed issue #12 as the user GET request is working.
 
 ---
+
+### 11/07/2019
+### From 0:00 to 1:00 EST (1.0 hour)
+Implemented PUT request, and tested it.
+
+Tested DELETE request.
+
+Done error handling and activity logs on the server.
+
+Closed issue #11 and #13.
+
+---
+
 ## Time Tally
 |  Day  | Hours |  Day  | Hours |  Day  | Hours |  Day  | Hours |
 |-------|-------|-------|-------|-------|-------|-------|-------|
@@ -247,5 +260,5 @@ Closed issue #12 as the user GET request is working.
 |  9/29 |  1.0  | 10/01 |  1.0  | 10/02 |  0.5  | 10/06 |  1.0  |
 | 10/10 |  3.0  | 10/19 |  1.0  | 10/20 |  1.5  | 10/21 |  1.5  |
 | 10/23 |  1.0  | 10/29 |  1.5  | 10/30 |  2.0  | 11/04 |  0.5  |
-| 11/05 |  3.0  | 11/06 |  1.5  |
-| Total | 31.5  |
+| 11/05 |  3.0  | 11/06 |  1.5  | 11/07 |  1.0  |
+| Total | 32.5  |
