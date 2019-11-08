@@ -251,6 +251,20 @@ Closed issue #11 and #13.
 
 ---
 
+### 11/08/2019
+### From 0:00 to 2:30 EST (2.5 hours)
+Made changes to the schema: indexed the 'tag' so that it's considered a key in the schema; created a child schema for the answers.
+
+The creation of database entries with a 'tag', a 'question' and one or more 'answers' is now possible. Each answer has a 'body' that contains the string to display, and the '_id' that connects to the next question. Everything described has been tested, however there is still room for improvement.
+
+With that, issue #16 has been closed.
+
+Added the functionality to send a "delete all" request to clean the collection, used for testing.
+
+New issues will be opened in the future: the possibility to send a 'tag' and having the server replace it with the corresponding '_id' in the 'link' field, to put less workload on the admin frontend. Before Sprint 4 it would be helpful to test whether it is possible to use the 'link' field to get the next question. One of the field of 'answers' is 'course'; this field is not required, but it can be useful. With a new collection containing a list of classes and/or courses, if there is a need to remove a course, it is possible to also remove all the answers that are related to that course without having to go through each one of them manually.
+
+---
+
 ## Time Tally
 |  Day  | Hours |  Day  | Hours |  Day  | Hours |  Day  | Hours |
 |-------|-------|-------|-------|-------|-------|-------|-------|
@@ -260,5 +274,5 @@ Closed issue #11 and #13.
 |  9/29 |  1.0  | 10/01 |  1.0  | 10/02 |  0.5  | 10/06 |  1.0  |
 | 10/10 |  3.0  | 10/19 |  1.0  | 10/20 |  1.5  | 10/21 |  1.5  |
 | 10/23 |  1.0  | 10/29 |  1.5  | 10/30 |  2.0  | 11/04 |  0.5  |
-| 11/05 |  3.0  | 11/06 |  1.5  | 11/07 |  1.0  |
-| Total | 32.5  |
+| 11/05 |  3.0  | 11/06 |  1.5  | 11/07 |  1.0  | 11/08 |  2.5  |
+| Total | 35.0  |
