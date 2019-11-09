@@ -265,6 +265,18 @@ New issues will be opened in the future: the possibility to send a 'tag' and hav
 
 ---
 
+### 11/09/2019
+### From 16:30 to 18:00 EST (1.5 hours)
+Worked on issue #17.
+
+Now, when a user selects an answer on the frontend, it is possible to request the following question (connected to the given answer) by sending a GET request containing the original 'tag' and the chose 'answer'.
+
+The code has been tested.
+
+Closed issue #17.
+
+---
+
 ## Time Tally
 |  Day  | Hours |  Day  | Hours |  Day  | Hours |  Day  | Hours |
 |-------|-------|-------|-------|-------|-------|-------|-------|
@@ -275,4 +287,5 @@ New issues will be opened in the future: the possibility to send a 'tag' and hav
 | 10/10 |  3.0  | 10/19 |  1.0  | 10/20 |  1.5  | 10/21 |  1.5  |
 | 10/23 |  1.0  | 10/29 |  1.5  | 10/30 |  2.0  | 11/04 |  0.5  |
 | 11/05 |  3.0  | 11/06 |  1.5  | 11/07 |  1.0  | 11/08 |  2.5  |
-| Total | 35.0  |
+| 11/09 |  1.5  |
+| Total | 36.5  |
