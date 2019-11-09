@@ -121,6 +121,12 @@ Created pop up window with react-strap. Added questions and buttons for answers.
 Connected pop up window with floating action button
 #
 
+**11/08/2019**
+
+**From 4:00 to 7:30 EST (3.5 Hours)**
+Created a progress bar and Next button. Worked with CSS on positioning. Debating reformating entire front end to material-ui with new found understanding off CSS with React components
+#
+
 ## Time Tally
 |  Day  | Hours |
 |-------|-------|
@@ -143,5 +149,6 @@ Connected pop up window with floating action button
 | 10/27 |  2.0  |
 | 11/03 |  2.0  |
 | 11/07 |  7.0  |
-| Total |  47.5 |
+| 11/07 |  3.5  |
+| Total |  51.0 |
 
