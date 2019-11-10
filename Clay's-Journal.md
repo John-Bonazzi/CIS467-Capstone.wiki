@@ -127,6 +127,12 @@ Connected pop up window with floating action button
 Created a progress bar and Next button. Worked with CSS on positioning. Debating reformating entire front end to material-ui with new found understanding off CSS with React components
 #
 
+**11/10/2019**
+
+**From 2:00 to 5:00 EST (3.0 Hours)**
+Met with team to discuss our individual progress as well as project progress. Worked on sprint 4 presentation and sprint 5 goals.
+#
+
 ## Time Tally
 |  Day  | Hours |
 |-------|-------|
@@ -150,5 +156,6 @@ Created a progress bar and Next button. Worked with CSS on positioning. Debating
 | 11/03 |  2.0  |
 | 11/07 |  7.0  |
 | 11/07 |  3.5  |
-| Total |  51.0 |
+| 11/10 |  3.0  |
+| Total |  54.0 |
 
