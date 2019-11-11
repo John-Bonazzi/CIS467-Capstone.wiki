@@ -105,6 +105,36 @@ Add to client folder
 **From 3:00 to 3:30 EST (0.5 hours)**
 Work on sprint report
 #
+**11/01/2019**
+
+**From 10:00 to 12:00 EST (2.0 hours)**
+Work on how to add button in lower right corner of screen
+#
+**11/04/2019**
+
+**From 09:00 to 12:00 EST (3.0 hours)**
+Start adding support to connect admin-front-end to backend and understanding postman
+#
+**11/09/2019**
+
+**From 08:00 to 12:00 EST (4.0 hours)**
+Work on connecting to backend and adding chat button
+#
+**11/09/2019**
+
+**From 01:00 to 8:00 EST (7.0 hours)**
+Work on connecting to backend. Trying to fix status 200 issue
+#
+**11/10/2019**
+
+**From 02:00 to 5:00 EST (3.0 hours)**
+Meet with team to work on presentation and troubleshoot issues
+#
+**11/10/2019**
+
+**From 08:00 to 10:00 EST (2.0 hours)**
+Work on presentation and connecting the backend to front end
+#
 
 ## Time Tally
 |  Day  | Hours |
@@ -128,4 +158,10 @@ Work on sprint report
 |  10/23|  1.0  |
 |  10/27|  1.0  |
 |  10/28|  0.5  |
-| Total |  28.0 |
+|  11/01|  2.0  |
+|  11/04|  3.0  |
+|  11/09|  4.0  |
+|  11/09|  7.0  |
+|  11/10|  3.0  |
+|  11/10|  2.0  |
+| Total |  49.0 |
