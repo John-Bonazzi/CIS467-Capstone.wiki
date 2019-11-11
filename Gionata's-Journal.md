@@ -277,6 +277,12 @@ Closed issue #17.
 
 ---
 
+### 11/10/2019
+### From 14:00 to 17:00 EST (3.0 hours)
+Meeting with the group to finalize Sprint 4 and define our goals for Sprint 5.
+
+---
+
 ## Time Tally
 |  Day  | Hours |  Day  | Hours |  Day  | Hours |  Day  | Hours |
 |-------|-------|-------|-------|-------|-------|-------|-------|
@@ -287,5 +293,5 @@ Closed issue #17.
 | 10/10 |  3.0  | 10/19 |  1.0  | 10/20 |  1.5  | 10/21 |  1.5  |
 | 10/23 |  1.0  | 10/29 |  1.5  | 10/30 |  2.0  | 11/04 |  0.5  |
 | 11/05 |  3.0  | 11/06 |  1.5  | 11/07 |  1.0  | 11/08 |  2.5  |
-| 11/09 |  1.5  |
-| Total | 36.5  |
+| 11/09 |  1.5  | 11/10 |  3.0  |
+| Total | 39.5  |
