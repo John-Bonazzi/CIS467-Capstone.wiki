@@ -293,6 +293,8 @@ Started to make the code more modular: keeping queries definition and http reque
 ### From 1:00 to 2:00 EST (1.0 hour)
 Completed changing the 'admin/question' GET and DELETE request to use queries in a separate file.
 
+---
+
 ## Time Tally
 |  Day  | Hours |  Day  | Hours |  Day  | Hours |  Day  | Hours |
 |-------|-------|-------|-------|-------|-------|-------|-------|
