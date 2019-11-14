@@ -290,8 +290,8 @@ Started to make the code more modular: keeping queries definition and http reque
 ---
 
 ### 11/14/2019
-### From 1:00 to 1:30 EST (0.5 hours)
-Completed changing the 'admin/question' get request to use queries in a separate file.
+### From 1:00 to 2:00 EST (1.0 hour)
+Completed changing the 'admin/question' GET and DELETE request to use queries in a separate file.
 
 ## Time Tally
 |  Day  | Hours |  Day  | Hours |  Day  | Hours |  Day  | Hours |
@@ -303,5 +303,5 @@ Completed changing the 'admin/question' get request to use queries in a separate
 | 10/10 |  3.0  | 10/19 |  1.0  | 10/20 |  1.5  | 10/21 |  1.5  |
 | 10/23 |  1.0  | 10/29 |  1.5  | 10/30 |  2.0  | 11/04 |  0.5  |
 | 11/05 |  3.0  | 11/06 |  1.5  | 11/07 |  1.0  | 11/08 |  2.5  |
-| 11/09 |  1.5  | 11/10 |  3.0  | 11/13 |  0.5  | 11/14 |  0.5  |
-| Total | 40.5  |
+| 11/09 |  1.5  | 11/10 |  3.0  | 11/13 |  0.5  | 11/14 |  1.0  |
+| Total | 41.0  |
