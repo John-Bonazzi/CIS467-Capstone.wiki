@@ -296,6 +296,10 @@ Completed changing the 'admin/question' GET and DELETE request to use queries in
 ---
 
 ## Time Tally
+
+| Total | 41.0  |
+|-------|-------|
+
 |  Day  | Hours |  Day  | Hours |  Day  | Hours |  Day  | Hours |
 |-------|-------|-------|-------|-------|-------|-------|-------|
 |  8/28 |  1.0  |  8/29 |  0.5  |  9/03 |  0.5  |  9/08 |  0.5  |
@@ -306,4 +310,4 @@ Completed changing the 'admin/question' GET and DELETE request to use queries in
 | 10/23 |  1.0  | 10/29 |  1.5  | 10/30 |  2.0  | 11/04 |  0.5  |
 | 11/05 |  3.0  | 11/06 |  1.5  | 11/07 |  1.0  | 11/08 |  2.5  |
 | 11/09 |  1.5  | 11/10 |  3.0  | 11/13 |  0.5  | 11/14 |  1.0  |
-| Total | 41.0  |
+
