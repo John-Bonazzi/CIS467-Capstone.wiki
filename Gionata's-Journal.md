@@ -283,6 +283,12 @@ Meeting with the group to finalize Sprint 4 and define our goals for Sprint 5.
 
 ---
 
+### 11/13/2019
+### From 22:30 to 23:00 EST (0.5 hours)
+Started to make the code more modular: keeping queries definition and http requests definition in separate files.
+
+---
+
 ## Time Tally
 |  Day  | Hours |  Day  | Hours |  Day  | Hours |  Day  | Hours |
 |-------|-------|-------|-------|-------|-------|-------|-------|
@@ -293,5 +299,5 @@ Meeting with the group to finalize Sprint 4 and define our goals for Sprint 5.
 | 10/10 |  3.0  | 10/19 |  1.0  | 10/20 |  1.5  | 10/21 |  1.5  |
 | 10/23 |  1.0  | 10/29 |  1.5  | 10/30 |  2.0  | 11/04 |  0.5  |
 | 11/05 |  3.0  | 11/06 |  1.5  | 11/07 |  1.0  | 11/08 |  2.5  |
-| 11/09 |  1.5  | 11/10 |  3.0  |
-| Total | 39.5  |
+| 11/09 |  1.5  | 11/10 |  3.0  | 11/13 |  0.5  |
+| Total | 40.0  |
