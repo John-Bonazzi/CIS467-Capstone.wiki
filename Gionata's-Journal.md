@@ -300,9 +300,19 @@ Changed the user GET request to require only one query, and less code.
 
 ---
 
+### 11/17/2019
+### From 0:00 to 2:00 EST (2.0 hours)
+Worked on the Sprint 5 report.
+
+Changed the query code to accept a callback function, making it possible to completely dissociate queries and requests.
+
+Changed the query function to save an element to return an error if the element has not been saved, either because of an actual error, or because another element with same 'tag' already exists.
+
+---
+
 ## Time Tally
 
-| Total | 42.0  |
+| Total | 44.0  |
 |-------|-------|
 
 |  Day  | Hours |  Day  | Hours |  Day  | Hours |  Day  | Hours |
@@ -315,4 +325,5 @@ Changed the user GET request to require only one query, and less code.
 | 10/23 |  1.0  | 10/29 |  1.5  | 10/30 |  2.0  | 11/04 |  0.5  |
 | 11/05 |  3.0  | 11/06 |  1.5  | 11/07 |  1.0  | 11/08 |  2.5  |
 | 11/09 |  1.5  | 11/10 |  3.0  | 11/13 |  0.5  | 11/14 |  2.0  |
+| 11/17 |  2.0  |
 
