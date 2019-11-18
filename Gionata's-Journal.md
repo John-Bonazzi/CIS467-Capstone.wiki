@@ -310,9 +310,17 @@ Changed the query function to save an element to return an error if the element 
 
 ---
 
+### 11/18/2019
+### From 0:00 to 2:00 EST (2.0 hours)
+Continued the work of slimming down and refactoring code.
+
+Along with refactoring, I took the chance to write actual documentation (JSDoc) for the code. Still a work-in-progress, it will be a new backlog issue for Sprint 5.
+
+---
+
 ## Time Tally
 
-| Total | 44.0  |
+| Total | 46.0  |
 |-------|-------|
 
 |  Day  | Hours |  Day  | Hours |  Day  | Hours |  Day  | Hours |
@@ -325,5 +333,5 @@ Changed the query function to save an element to return an error if the element 
 | 10/23 |  1.0  | 10/29 |  1.5  | 10/30 |  2.0  | 11/04 |  0.5  |
 | 11/05 |  3.0  | 11/06 |  1.5  | 11/07 |  1.0  | 11/08 |  2.5  |
 | 11/09 |  1.5  | 11/10 |  3.0  | 11/13 |  0.5  | 11/14 |  2.0  |
-| 11/17 |  2.0  |
+| 11/17 |  2.0  | 11/18 |  2.0  |
 
