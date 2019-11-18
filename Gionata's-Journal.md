@@ -321,11 +321,18 @@ Continued the work of commenting code.
 
 Wrote the starting code for the server. It is similar to a bootstrap, the first request from that IP starts from the initial element in the database. There are a lot of problems with it, first and foremost I could not test it with multiple users. It will need a lot more testing.
 
+### From 15:00 to 16:00 EST (1.0 hour)
+Continued the work of commenting code.
+
+Made some changes to the way the server handles errors.
+
+No specific issue has been completed but since the changes are many, the code has been pushed to the branch.
+
 ---
 
 ## Time Tally
 
-| Total | 47.0  |
+| Total | 48.0  |
 |-------|-------|
 
 |  Day  | Hours |  Day  | Hours |  Day  | Hours |  Day  | Hours |
@@ -338,5 +345,5 @@ Wrote the starting code for the server. It is similar to a bootstrap, the first 
 | 10/23 |  1.0  | 10/29 |  1.5  | 10/30 |  2.0  | 11/04 |  0.5  |
 | 11/05 |  3.0  | 11/06 |  1.5  | 11/07 |  1.0  | 11/08 |  2.5  |
 | 11/09 |  1.5  | 11/10 |  3.0  | 11/13 |  0.5  | 11/14 |  2.0  |
-| 11/17 |  2.0  | 11/18 |  3.0  |
+| 11/17 |  2.0  | 11/18 |  4.0  |
 
