@@ -316,11 +316,16 @@ Continued the work of slimming down and refactoring code.
 
 Along with refactoring, I took the chance to write actual documentation (JSDoc) for the code. Still a work-in-progress, it will be a new backlog issue for Sprint 5.
 
+### From 13:30 to 14:30 EST (1.0 hour)
+Continued the work of commenting code.
+
+Wrote the starting code for the server. It is similar to a bootstrap, the first request from that IP starts from the initial element in the database. There are a lot of problems with it, first and foremost I could not test it with multiple users. It will need a lot more testing.
+
 ---
 
 ## Time Tally
 
-| Total | 46.0  |
+| Total | 47.0  |
 |-------|-------|
 
 |  Day  | Hours |  Day  | Hours |  Day  | Hours |  Day  | Hours |
@@ -333,5 +338,5 @@ Along with refactoring, I took the chance to write actual documentation (JSDoc) 
 | 10/23 |  1.0  | 10/29 |  1.5  | 10/30 |  2.0  | 11/04 |  0.5  |
 | 11/05 |  3.0  | 11/06 |  1.5  | 11/07 |  1.0  | 11/08 |  2.5  |
 | 11/09 |  1.5  | 11/10 |  3.0  | 11/13 |  0.5  | 11/14 |  2.0  |
-| 11/17 |  2.0  | 11/18 |  2.0  |
+| 11/17 |  2.0  | 11/18 |  3.0  |
 
