@@ -145,6 +145,12 @@ Got Gio's backend from github, put it into my code in place of the original back
 Worked on the 200 response error we had in previous sprint, Turned out that the GET request was not even being made. Worked on getting the GET request to work, pass parameters, and correctly map to state.
 #
 
+**11/20/2019**
+
+**From 2:00 to 3:00 EST (1.0 Hours)**
+Worked on the axios get request calls as well as interpreting the calls in the backend. Showed Ryan my progress so he could work on it too.
+#
+
 ## Time Tally
 |  Day  | Hours |
 |-------|-------|
@@ -171,5 +177,6 @@ Worked on the 200 response error we had in previous sprint, Turned out that the 
 | 11/10 |  3.0  |
 | 11/14 |  3.0  |
 | 11/19 |  6.0  |
-| Total |  63.0 |
+| 11/20 |  1.0  |
+| Total |  64.0 |
 
