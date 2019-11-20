@@ -133,6 +133,18 @@ Created a progress bar and Next button. Worked with CSS on positioning. Debating
 Met with team to discuss our individual progress as well as project progress. Worked on sprint 4 presentation and sprint 5 goals.
 #
 
+**11/14/2019**
+
+**From 1:00 to 4:00 EST (3.0 Hours)**
+Got Gio's backend from github, put it into my code in place of the original backend, got the application up and running with no connection to database
+#
+
+**11/19/2019**
+
+**From 2:00 to 8:00 EST (6.0 Hours)**
+Worked on the 200 response error we had in previous sprint, Turned out that the GET request was not even being made. Worked on getting the GET request to work, pass parameters, and correctly map to state.
+#
+
 ## Time Tally
 |  Day  | Hours |
 |-------|-------|
@@ -157,5 +169,7 @@ Met with team to discuss our individual progress as well as project progress. Wo
 | 11/07 |  7.0  |
 | 11/07 |  3.5  |
 | 11/10 |  3.0  |
-| Total |  54.0 |
+| 11/14 |  3.0  |
+| 11/19 |  6.0  |
+| Total |  63.0 |
 
