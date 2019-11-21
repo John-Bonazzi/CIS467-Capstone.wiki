@@ -350,10 +350,19 @@ Started the creation of a schema for the classes/subjects to be displayed after 
 
 Pushed the code, closing issues #20, #24 and #28
 --- 
+### 11/21/2019
+### From 13:30 to 14:00 EST (0.5 hours)
+Continued the work of commenting code.
+
+Fixed the put request to not create new fields if they do not exist, as well as running the schema's validators upon update so that the update matches the given schema.
+
+Pushed the code, closing issue #22.
+
+---
 
 ## Time Tally
 
-| Total | 50.0  |
+| Total | 50.5  |
 |-------|-------|
 
 |  Day  | Hours |  Day  | Hours |  Day  | Hours |  Day  | Hours |
@@ -366,5 +375,5 @@ Pushed the code, closing issues #20, #24 and #28
 | 10/23 |  1.0  | 10/29 |  1.5  | 10/30 |  2.0  | 11/04 |  0.5  |
 | 11/05 |  3.0  | 11/06 |  1.5  | 11/07 |  1.0  | 11/08 |  2.5  |
 | 11/09 |  1.5  | 11/10 |  3.0  | 11/13 |  0.5  | 11/14 |  2.0  |
-| 11/17 |  2.0  | 11/18 |  4.0  | 11/20 |  2.0  |
+| 11/17 |  2.0  | 11/18 |  4.0  | 11/20 |  2.0  | 11/21 |  0.5  |
 
