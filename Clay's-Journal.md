@@ -151,6 +151,13 @@ Worked on the 200 response error we had in previous sprint, Turned out that the 
 Worked on the axios get request calls as well as interpreting the calls in the backend. Showed Ryan my progress so he could work on it too.
 #
 
+**11/21/2019**
+
+**From 3:00 to 4:00 EST (1.0 Hours)**
+Found new library for progress. Implementing material ui for 'stepper' progress which shows user current out of total progress.
+#
+
+
 ## Time Tally
 |  Day  | Hours |
 |-------|-------|
@@ -178,5 +185,6 @@ Worked on the axios get request calls as well as interpreting the calls in the b
 | 11/14 |  3.0  |
 | 11/19 |  6.0  |
 | 11/20 |  1.0  |
-| Total |  64.0 |
+| 11/21 |  1.0  |
+| Total |  65.0 |
 
