@@ -341,18 +341,19 @@ Continued the work of commenting code.
 
 Fixed a bug in the delete request, as it wasn't making any changes in the database due to a bug introduced in the past few days.
 
-### From 21:30 to 23:00 EST (1.5 hours)
+### From 21:30 to 23:30 EST (2.0 hours)
 Continued the work of commenting code.
 
 Worked on changing the database schema to support multiple-choice answers. Also, introduced the 'require' field in the schema that is used to limit the selection of a question only if the pre-requisite are met, like other specific answers have been given before that.
 
 Started the creation of a schema for the classes/subjects to be displayed after the questioning part of the app is over.
 
+Pushed the code, closing issues #20, #24 and #28
 --- 
 
 ## Time Tally
 
-| Total | 49.5  |
+| Total | 50.0  |
 |-------|-------|
 
 |  Day  | Hours |  Day  | Hours |  Day  | Hours |  Day  | Hours |
@@ -365,5 +366,5 @@ Started the creation of a schema for the classes/subjects to be displayed after 
 | 10/23 |  1.0  | 10/29 |  1.5  | 10/30 |  2.0  | 11/04 |  0.5  |
 | 11/05 |  3.0  | 11/06 |  1.5  | 11/07 |  1.0  | 11/08 |  2.5  |
 | 11/09 |  1.5  | 11/10 |  3.0  | 11/13 |  0.5  | 11/14 |  2.0  |
-| 11/17 |  2.0  | 11/18 |  4.0  | 11/20 |  1.5  |
+| 11/17 |  2.0  | 11/18 |  4.0  | 11/20 |  2.0  |
 
