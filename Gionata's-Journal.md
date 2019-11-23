@@ -368,11 +368,20 @@ Added the functionality to pass many elements and store them in one single reque
 
 Along with that, introduced a couple more error codes supported: '200 OK', but as a partial completion of a request along with a JSON of errors encountered, and a '501 Not Supported' if the server tries to call a non-existent function.
 
+### From 21:30 to 0:00 EST (2.5 hours)
+Continued the work of commenting code.
+
+Completed the separation of functions in separate modules.
+
+Added the support for session data and cookies. With this, when a user connects for the first time they'll be always shown the introductory message. If they disconnect, the last element in the database they visited is stored and so the session can be restored (for example, if they close the browser web and reconnect, they can restart from where they were before).
+
+Along with that, a session time limit has been created, so that inactive users are "disconnected". Right now, if 5 minutes pass from the last request, the user will be disconnected and they'll have to restart the process. This is a way to preserve the server's resources, as every session data gets purged.
+
 ---
 
 ## Time Tally
 
-| Total | 52.0  |
+| Total | 54.5  |
 |-------|-------|
 
 |  Day  | Hours |  Day  | Hours |  Day  | Hours |  Day  | Hours |
@@ -386,5 +395,5 @@ Along with that, introduced a couple more error codes supported: '200 OK', but a
 | 11/05 |  3.0  | 11/06 |  1.5  | 11/07 |  1.0  | 11/08 |  2.5  |
 | 11/09 |  1.5  | 11/10 |  3.0  | 11/13 |  0.5  | 11/14 |  2.0  |
 | 11/17 |  2.0  | 11/18 |  4.0  | 11/20 |  2.0  | 11/21 |  0.5  |
-| 11/22 |  1.5  |
+| 11/22 |  4.0  |
 
