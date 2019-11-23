@@ -360,9 +360,19 @@ Pushed the code, closing issue #22.
 
 ---
 
+### 11/22/2019
+### From 19:30 to 21:00 EST (1.5 hours)
+Continued the work of commenting code.
+
+Added the functionality to pass many elements and store them in one single request. that will make the backup and restoration of a collection faster.
+
+Along with that, introduced a couple more error codes supported: '200 OK', but as a partial completion of a request along with a JSON of errors encountered, and a '501 Not Supported' if the server tries to call a non-existent function.
+
+---
+
 ## Time Tally
 
-| Total | 50.5  |
+| Total | 52.0  |
 |-------|-------|
 
 |  Day  | Hours |  Day  | Hours |  Day  | Hours |  Day  | Hours |
@@ -376,4 +386,5 @@ Pushed the code, closing issue #22.
 | 11/05 |  3.0  | 11/06 |  1.5  | 11/07 |  1.0  | 11/08 |  2.5  |
 | 11/09 |  1.5  | 11/10 |  3.0  | 11/13 |  0.5  | 11/14 |  2.0  |
 | 11/17 |  2.0  | 11/18 |  4.0  | 11/20 |  2.0  | 11/21 |  0.5  |
+| 11/22 |  1.5  |
 
