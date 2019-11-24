@@ -135,6 +135,21 @@ Meet with team to work on presentation and troubleshoot issues
 **From 08:00 to 10:00 EST (2.0 hours)**
 Work on presentation and connecting the backend to front end
 #
+**11/15/2019**
+
+**From 09:00 to 11:00 EST (2.0 hours)**
+Put progress into trying to fix the 200 error. Postman working fine
+#
+**11/20/2019**
+
+**From 09:00 to 11:00 EST (2.0 hours)**
+Work with the latest backend in trying to find other ways to make the api work.
+#
+**11/10/2019**
+
+**From 08:00 to 10:00 EST (2.0 hours)**
+Work on presentation and connecting the backend to front end
+#
 
 ## Time Tally
 |  Day  | Hours |
