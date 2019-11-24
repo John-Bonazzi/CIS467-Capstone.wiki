@@ -379,9 +379,27 @@ Along with that, a session time limit has been created, so that inactive users a
 
 ---
 
+### 11/23/2019
+### From 19:00 to 20:00 EST (1.0 hour)
+Continued the work of commenting code.
+
+Worked on issue #21.
+
+---
+
+### 11/24/2019
+### From 0:30 to 1:00 EST (0.5 hours)
+Completed the documentation.
+
+Completed issue #21.
+
+Closed issues #21 and #31 (documentation).
+
+---
+
 ## Time Tally
 
-| Total | 54.5  |
+| Total | 56.0  |
 |-------|-------|
 
 |  Day  | Hours |  Day  | Hours |  Day  | Hours |  Day  | Hours |
@@ -395,5 +413,5 @@ Along with that, a session time limit has been created, so that inactive users a
 | 11/05 |  3.0  | 11/06 |  1.5  | 11/07 |  1.0  | 11/08 |  2.5  |
 | 11/09 |  1.5  | 11/10 |  3.0  | 11/13 |  0.5  | 11/14 |  2.0  |
 | 11/17 |  2.0  | 11/18 |  4.0  | 11/20 |  2.0  | 11/21 |  0.5  |
-| 11/22 |  4.0  |
+| 11/22 |  4.0  | 11/23 |  1.0  | 11/24 |  0.5  |
 
