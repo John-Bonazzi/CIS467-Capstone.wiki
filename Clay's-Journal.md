@@ -157,6 +157,18 @@ Worked on the axios get request calls as well as interpreting the calls in the b
 Found new library for progress. Implementing material ui for 'stepper' progress which shows user current out of total progress.
 #
 
+**11/22/2019**
+
+**From 12:00 to 5:00 EST (5.0 Hours)**
+Continued working on get issue. Worked with new library attempting to add the new progress bar. Ran into many issues that took enormous amounts of time to debug. Moving progress bar to next sprint.
+#
+
+**11/24/2019**
+
+**From 3:00 to 4:30 EST (1.5 Hours)**
+Met with the team, going over the poster, sprint 5 report, and solution to the major bug we were running into.
+#
+
 
 ## Time Tally
 |  Day  | Hours |
@@ -186,5 +198,7 @@ Found new library for progress. Implementing material ui for 'stepper' progress 
 | 11/19 |  6.0  |
 | 11/20 |  1.0  |
 | 11/21 |  1.0  |
-| Total |  65.0 |
+| 11/22 |  5.0  |
+| 11/24 |  1.5  |
+| Total |  71.5 |
 
