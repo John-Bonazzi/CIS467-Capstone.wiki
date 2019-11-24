@@ -145,10 +145,10 @@ Put progress into trying to fix the 200 error. Postman working fine
 **From 09:00 to 11:00 EST (2.0 hours)**
 Work with the latest backend in trying to find other ways to make the api work.
 #
-**11/10/2019**
+**11/23/2019**
 
-**From 08:00 to 10:00 EST (2.0 hours)**
-Work on presentation and connecting the backend to front end
+**From 04:30 to 08:30 EST (4.0 hours)**
+Look into ways to deploy the backend, begin enforcing rules on front-end. Put progress towards 200 error
 #
 
 ## Time Tally
@@ -179,4 +179,7 @@ Work on presentation and connecting the backend to front end
 |  11/09|  7.0  |
 |  11/10|  3.0  |
 |  11/10|  2.0  |
-| Total |  49.0 |
+|  11/15|  2.0  |
+|  11/20|  2.0  |
+|  11/23|  4.0  |
+| Total |  57.0 |
