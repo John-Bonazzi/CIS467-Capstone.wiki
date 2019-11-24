@@ -395,11 +395,18 @@ Completed issue #21.
 
 Closed issues #21 and #31 (documentation).
 
+### From 1:30 to 2:00 EST (0.5 hours)
+Looked into axios (library to send HTTP requests) to prepare for the meeting.
+
+Wrote code that was able to successfully communicate with the server, during the meeting I'll test my solution with the other's code. 
+
+If that works, issue #27 would be considered completed.
+
 ---
 
 ## Time Tally
 
-| Total | 56.0  |
+| Total | 56.5  |
 |-------|-------|
 
 |  Day  | Hours |  Day  | Hours |  Day  | Hours |  Day  | Hours |
@@ -413,5 +420,5 @@ Closed issues #21 and #31 (documentation).
 | 11/05 |  3.0  | 11/06 |  1.5  | 11/07 |  1.0  | 11/08 |  2.5  |
 | 11/09 |  1.5  | 11/10 |  3.0  | 11/13 |  0.5  | 11/14 |  2.0  |
 | 11/17 |  2.0  | 11/18 |  4.0  | 11/20 |  2.0  | 11/21 |  0.5  |
-| 11/22 |  4.0  | 11/23 |  1.0  | 11/24 |  0.5  |
+| 11/22 |  4.0  | 11/23 |  1.0  | 11/24 |  1.0  |
 
