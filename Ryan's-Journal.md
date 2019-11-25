@@ -150,7 +150,16 @@ Work with the latest backend in trying to find other ways to make the api work.
 **From 04:30 to 08:30 EST (4.0 hours)**
 Look into ways to deploy the backend, begin enforcing rules on front-end. Put progress towards 200 error
 #
+**11/24/2019**
 
+**From 02:00 to 04:30 EST (2.5 hours)**
+Fixed 200 issues with Gionata, worked on sprint report, and worked on poster
+#
+**11/24/2019**
+
+**From 07:00 to 10:00 EST (3.0 hours)**
+Made progress on admin-front end, added more options of adding a question
+#
 ## Time Tally
 |  Day  | Hours |
 |-------|-------|
@@ -182,4 +191,6 @@ Look into ways to deploy the backend, begin enforcing rules on front-end. Put pr
 |  11/15|  2.0  |
 |  11/20|  2.0  |
 |  11/23|  4.0  |
-| Total |  57.0 |
+|  11/24|  2.5  |
+|  11/24|  3.0  |
+| Total |  62.5 |
