@@ -169,6 +169,12 @@ Continued working on get issue. Worked with new library attempting to add the ne
 Met with the team, going over the poster, sprint 5 report, and solution to the major bug we were running into.
 #
 
+**11/24/2019**
+
+**From 6:00 to 10:30 EST (4.5 Hours)**
+Finished up the Sprint 5 report, created the project poster in Adobe In Design
+#
+
 
 ## Time Tally
 |  Day  | Hours |
@@ -200,5 +206,6 @@ Met with the team, going over the poster, sprint 5 report, and solution to the m
 | 11/21 |  1.0  |
 | 11/22 |  5.0  |
 | 11/24 |  1.5  |
-| Total |  71.5 |
+| 11/24 |  4.5  |
+| Total |  75.0 |
 
