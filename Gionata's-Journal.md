@@ -402,11 +402,18 @@ Wrote code that was able to successfully communicate with the server, during the
 
 If that works, issue #27 would be considered completed.
 
+### From 14:00 to 16:00 EST (2.0 hours)
+Met with the group to work on the poster and on issue #27.
+
+Issue #27 has been completed, and updated server code has been pushed.
+
+The problem was that React would strip the body content of a request in the case of a GET request, which made the server misbehave. Checks have been put in place to fix this server behavior so that in the future such problems are more easily tested. The server has also been changed to make use of URL parameters instead of data in the request body for GET, PUT and DELETE requests.
+
 ---
 
 ## Time Tally
 
-| Total | 56.5  |
+| Total | 58.5  |
 |-------|-------|
 
 |  Day  | Hours |  Day  | Hours |  Day  | Hours |  Day  | Hours |
@@ -420,5 +427,5 @@ If that works, issue #27 would be considered completed.
 | 11/05 |  3.0  | 11/06 |  1.5  | 11/07 |  1.0  | 11/08 |  2.5  |
 | 11/09 |  1.5  | 11/10 |  3.0  | 11/13 |  0.5  | 11/14 |  2.0  |
 | 11/17 |  2.0  | 11/18 |  4.0  | 11/20 |  2.0  | 11/21 |  0.5  |
-| 11/22 |  4.0  | 11/23 |  1.0  | 11/24 |  1.0  |
+| 11/22 |  4.0  | 11/23 |  1.0  | 11/24 |  3.0  |
 
