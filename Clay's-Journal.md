@@ -172,7 +172,7 @@ Met with the team, going over the poster, sprint 5 report, and solution to the m
 **11/24/2019**
 
 **From 6:00 to 10:30 EST (4.5 Hours)**
-Finished up the Sprint 5 report, created the project poster in Adobe In Design
+finished up Sprint 5 report, created the project poster in Adobe InDesign.
 #
 
 
@@ -207,5 +207,5 @@ Finished up the Sprint 5 report, created the project poster in Adobe In Design
 | 11/22 |  5.0  |
 | 11/24 |  1.5  |
 | 11/24 |  4.5  |
-| Total |  75.0 |
+| Total |  76.0 |
 
