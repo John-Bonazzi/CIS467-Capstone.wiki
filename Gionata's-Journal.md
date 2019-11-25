@@ -410,10 +410,19 @@ Issue #27 has been completed, and updated server code has been pushed.
 The problem was that React would strip the body content of a request in the case of a GET request, which made the server misbehave. Checks have been put in place to fix this server behavior so that in the future such problems are more easily tested. The server has also been changed to make use of URL parameters instead of data in the request body for GET, PUT and DELETE requests.
 
 ---
+### 11/25/2019
+### From 0:00 to 1:30 EST (1.5 hours)
+Deployed the server to a hosting service called Heroku.
+
+To make the app work remotely on the hosted service, I had to make a few changes in the code.
+
+With that, issue #39 has been completed & closed.
+
+---
 
 ## Time Tally
 
-| Total | 58.5  |
+| Total | 60.0  |
 |-------|-------|
 
 |  Day  | Hours |  Day  | Hours |  Day  | Hours |  Day  | Hours |
@@ -427,5 +436,5 @@ The problem was that React would strip the body content of a request in the case
 | 11/05 |  3.0  | 11/06 |  1.5  | 11/07 |  1.0  | 11/08 |  2.5  |
 | 11/09 |  1.5  | 11/10 |  3.0  | 11/13 |  0.5  | 11/14 |  2.0  |
 | 11/17 |  2.0  | 11/18 |  4.0  | 11/20 |  2.0  | 11/21 |  0.5  |
-| 11/22 |  4.0  | 11/23 |  1.0  | 11/24 |  3.0  |
+| 11/22 |  4.0  | 11/23 |  1.0  | 11/24 |  3.0  | 11/25 |  1.5  |
 
