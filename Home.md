@@ -11,7 +11,7 @@ The wiki contains this home page with links to the various files and steps in th
 ### [Sprint 1](https://github.com/GionataB/CIS467-Capstone/wiki/Sprint-1)
 ### [Sprint 3](https://github.com/GionataB/CIS467-Capstone/wiki/Sprint-3)
 ### [Sprint 4](https://docs.google.com/presentation/d/1w1Rc96glkxDjLqOHWX3TEi7G9-jeHebNfvN5-pjbvDk/edit?usp=sharing)
-### [Sprint 5](https://docs.google.com/document/d/1moA3gyga7U5QE5MXbvlpx5jV7Ap6hbRJe7nkSFFgWt0/edit?usp=sharing)
+### [Sprint 5](https://github.com/GionataB/CIS467-Capstone/wiki/Sprint-5)
 
 
 ---
