@@ -430,11 +430,18 @@ Created routes and REST requests for courses.
 
 Pushed code, closing issues #36 and #37
 
+### From 15:30 to 18:30 EST (3.0 hours)
+Completed the admin side of the server, deployed and release-ready.
+
+Completed most of the user side of the server, only missing history storage before being release-ready.
+
+Set up AWS S3 storage to store the documentation in the future.
+
 ---
 
 ## Time Tally
 
-| Total | 61.0  |
+| Total | 64.0  |
 |-------|-------|
 
 |  Day  | Hours |  Day  | Hours |  Day  | Hours |  Day  | Hours |
@@ -448,5 +455,5 @@ Pushed code, closing issues #36 and #37
 | 11/05 |  3.0  | 11/06 |  1.5  | 11/07 |  1.0  | 11/08 |  2.5  |
 | 11/09 |  1.5  | 11/10 |  3.0  | 11/13 |  0.5  | 11/14 |  2.0  |
 | 11/17 |  2.0  | 11/18 |  4.0  | 11/20 |  2.0  | 11/21 |  0.5  |
-| 11/22 |  4.0  | 11/23 |  1.0  | 11/24 |  3.0  | 11/25 |  2.5  |
+| 11/22 |  4.0  | 11/23 |  1.0  | 11/24 |  3.0  | 11/25 |  5.5  |
 
