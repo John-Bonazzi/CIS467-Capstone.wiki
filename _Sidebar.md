@@ -26,7 +26,11 @@
 - [Conclusion](https://github.com/GionataB/CIS467-Capstone/wiki/Sprint-3#conclusion)
 - [Google Doc version](https://docs.google.com/document/d/1ZujrWq6ko95TzCoJ6isGk3ahqkNsaD2VVlvqlFUSakg/edit?usp=sharing)
 ### [Sprint 4](https://docs.google.com/presentation/d/1w1Rc96glkxDjLqOHWX3TEi7G9-jeHebNfvN5-pjbvDk/edit?usp=sharing)
-### [Sprint 5]()
+### [Sprint 5](https://github.com/GionataB/CIS467-Capstone/wiki/Sprint-5)
+- [Intended Progress](https://github.com/GionataB/CIS467-Capstone/wiki/Sprint-5#intended-progress)
+- [Problems Encountered](https://github.com/GionataB/CIS467-Capstone/wiki/Sprint-5#problems-encountered)
+- [Burn Down Chart](https://github.com/GionataB/CIS467-Capstone/wiki/Sprint-5#update-of-burn-down-chart)
+- [Conclusion](https://github.com/GionataB/CIS467-Capstone/wiki/Sprint-5#conclusion)
 - [Google Doc version](https://docs.google.com/document/d/1moA3gyga7U5QE5MXbvlpx5jV7Ap6hbRJe7nkSFFgWt0/edit?usp=sharing)
 
 ## Journals
