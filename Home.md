@@ -2,6 +2,8 @@ Welcome to the CIS467-Capstone wiki!
 
 The wiki contains this home page with links to the various files and steps in the project. At the end of the wiki, you will find a link to a page, for each person in the group, to use as a personal journal describing their activity throughout the project.
 
+### [Project Day Poster](https://drive.google.com/file/d/1P_n4bp7wBc8kWPA69MmU0Mw9Q1i1JAdU/view?usp=sharing)
+
 ---
 
 ### [Prospectus](https://github.com/GionataB/CIS467-Capstone/wiki/Prospectus)
