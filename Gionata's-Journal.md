@@ -418,11 +418,16 @@ To make the app work remotely on the hosted service, I had to make a few changes
 
 With that, issue #39 has been completed & closed.
 
+### From 2:10 to 2:40 EST (0.5 hours)
+Completed Sprint 5 report.
+
+Created a markdown copy of Sprint 5 report, and published it on the wiki.
+
 ---
 
 ## Time Tally
 
-| Total | 60.0  |
+| Total | 60.5  |
 |-------|-------|
 
 |  Day  | Hours |  Day  | Hours |  Day  | Hours |  Day  | Hours |
@@ -436,5 +441,5 @@ With that, issue #39 has been completed & closed.
 | 11/05 |  3.0  | 11/06 |  1.5  | 11/07 |  1.0  | 11/08 |  2.5  |
 | 11/09 |  1.5  | 11/10 |  3.0  | 11/13 |  0.5  | 11/14 |  2.0  |
 | 11/17 |  2.0  | 11/18 |  4.0  | 11/20 |  2.0  | 11/21 |  0.5  |
-| 11/22 |  4.0  | 11/23 |  1.0  | 11/24 |  3.0  | 11/25 |  1.5  |
+| 11/22 |  4.0  | 11/23 |  1.0  | 11/24 |  3.0  | 11/25 |  2.0  |
 
