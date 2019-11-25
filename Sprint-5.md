@@ -82,7 +82,7 @@ Unfortunately, both front-ends development have been side-tracked by the request
 
 The rest of the things that are supported by the server will not be supported by the front-end web pages, as we do not believe to have everything ready for Project Day.
 
-# Update of Burn Down Chart and Future Sprints
+# Update of Burn Down Chart
 
 ## Burn-down chart
 
