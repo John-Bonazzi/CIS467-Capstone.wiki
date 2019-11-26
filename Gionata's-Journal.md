@@ -437,11 +437,16 @@ Completed most of the user side of the server, only missing history storage befo
 
 Set up AWS S3 storage to store the documentation in the future.
 
+### From 19:00 to 22:00 EST (3.0 hours)
+I was able to connect the server to the server's documentation hosted on an AWS S3 server.
+
+By browsing to the server address ('/'), it is possible to browse all the documentation for the server.
+
 ---
 
 ## Time Tally
 
-| Total | 64.0  |
+| Total | 67.0  |
 |-------|-------|
 
 |  Day  | Hours |  Day  | Hours |  Day  | Hours |  Day  | Hours |
@@ -455,5 +460,5 @@ Set up AWS S3 storage to store the documentation in the future.
 | 11/05 |  3.0  | 11/06 |  1.5  | 11/07 |  1.0  | 11/08 |  2.5  |
 | 11/09 |  1.5  | 11/10 |  3.0  | 11/13 |  0.5  | 11/14 |  2.0  |
 | 11/17 |  2.0  | 11/18 |  4.0  | 11/20 |  2.0  | 11/21 |  0.5  |
-| 11/22 |  4.0  | 11/23 |  1.0  | 11/24 |  3.0  | 11/25 |  5.5  |
+| 11/22 |  4.0  | 11/23 |  1.0  | 11/24 |  3.0  | 11/25 |  8.5  |
 
