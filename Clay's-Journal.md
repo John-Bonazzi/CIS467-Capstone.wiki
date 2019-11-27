@@ -214,5 +214,5 @@ Connected to Gio's remotely hosted backend. Switched to only running client. Map
 | 11/24 |  1.5  |
 | 11/24 |  4.5  |
 | 11/24 |  5.5  |
-| Total |  81.5 |
+| Total |  81.0 |
 
