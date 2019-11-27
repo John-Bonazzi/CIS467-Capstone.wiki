@@ -172,7 +172,13 @@ Met with the team, going over the poster, sprint 5 report, and solution to the m
 **11/24/2019**
 
 **From 6:00 to 10:30 EST (4.5 Hours)**
-finished up Sprint 5 report, created the project poster in Adobe InDesign.
+Created poster, finished up sprint 5 report
+#
+
+**11/26/2019**
+
+**From 3:00 to 8:30 EST (5.5 Hours)**
+Connected to Gio's remotely hosted backend. Switched to only running client. Mapped new schema to state on componenets. Worked on Progress bar. Added answers to correlating buttons
 #
 
 
@@ -207,5 +213,6 @@ finished up Sprint 5 report, created the project poster in Adobe InDesign.
 | 11/22 |  5.0  |
 | 11/24 |  1.5  |
 | 11/24 |  4.5  |
-| Total |  76.0 |
+| 11/24 |  5.5  |
+| Total |  81.5 |
 
