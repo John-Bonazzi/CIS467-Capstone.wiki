@@ -97,7 +97,7 @@ Finally got code correctly pushed to github under own development branch
 
 **10/23/2019**
 
-**From 3:00 to 4:00 EST (1 Hour)**
+**From 3:00 to 3:30 EST (0.5 Hours)**
 Created Floating Action Button
 #
 
@@ -200,7 +200,7 @@ Connected to Gio's remotely hosted backend. Switched to only running client. Map
 | 10/16 |  3.0  |
 | 10/17 |  2.0  |
 | 10/23 |  0.5  |
-| 10/23 |  1.0  |
+| 10/23 |  0.5  |
 | 10/27 |  2.0  |
 | 11/03 |  2.0  |
 | 11/07 |  7.0  |
