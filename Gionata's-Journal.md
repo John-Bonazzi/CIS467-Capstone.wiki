@@ -454,10 +454,17 @@ Issue #38 has been completed and closed.
 With that, my part officially becomes maintenance, as the server is completed with all the requirements; the only changes I plan to make are bug fixes for bugs found during integration.
 
 ---
+### 11/30/2019
+### From 2:00 to 3:30 EST (1.5 hours)
+Changed queries to rely on the tag instead of _id: that allows for populating the database more flexibly upon changing an element, since the tag does not change where the _id might change in the case the element has to be deleted and reinserted. For example, if too many errors are present in a single element it might be faster to delete it, make the changes in a local file, and post the new file; that would give the element same tag, but different _id, before the change that would have meant going back manually to every reference to that element and change the reference value to the new _id, now there is no need to make changes as long as the tag remains the same.
+
+Started populating the database with element that will be used during the demo.
+
+---
 
 ## Time Tally
 
-| Total | 67.5  |
+| Total | 69.0  |
 |-------|-------|
 
 |  Day  | Hours |  Day  | Hours |  Day  | Hours |  Day  | Hours |
@@ -472,5 +479,5 @@ With that, my part officially becomes maintenance, as the server is completed wi
 | 11/09 |  1.5  | 11/10 |  3.0  | 11/13 |  0.5  | 11/14 |  2.0  |
 | 11/17 |  2.0  | 11/18 |  4.0  | 11/20 |  2.0  | 11/21 |  0.5  |
 | 11/22 |  4.0  | 11/23 |  1.0  | 11/24 |  3.0  | 11/25 |  8.5  |
-| 11/27 |  0.5  |
+| 11/27 |  0.5  | 11/30 |  1.5  |
 
