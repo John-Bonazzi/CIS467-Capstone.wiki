@@ -181,6 +181,19 @@ Created poster, finished up sprint 5 report
 Connected to Gio's remotely hosted backend. Switched to only running client. Mapped new schema to state on componenets. Worked on Progress bar. Added answers to correlating buttons
 #
 
+**11/30/2019**
+
+**From 6:00 to 7:00 EST (1.0 Hour)**
+Updated zenhub, confirmed new schema, pulled new code and pushed to github
+#
+
+**12/01/2019**
+
+**From 8:00 to 2:30 EST (6.5 Hours)**
+Updated UI look. Refactored code and got just client to front end. Cleaned up UI to only contain button. 
+Attempted to push to Heroku. Created new repository and got user client hosted on Heroku
+#
+
 
 ## Time Tally
 |  Day  | Hours |
@@ -214,5 +227,7 @@ Connected to Gio's remotely hosted backend. Switched to only running client. Map
 | 11/24 |  1.5  |
 | 11/24 |  4.5  |
 | 11/24 |  5.5  |
-| Total |  81.0 |
+| 11/30 |  1.0  |
+| 12/01 |  6.5  |
+| Total |  88.0 |
 
