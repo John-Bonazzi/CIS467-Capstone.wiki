@@ -477,11 +477,16 @@ Populated the database following the graph pinned on Slack (provided by the prof
 
 It will be used for the demo.
 
+### From 16:00 to 16:30 EST (0.5 hours)
+Upon request, changed the server to make cookies support optional.
+
+Code deployed on GitHub.
+
 ---
 
 ## Time Tally
 
-| Total | 71.0  |
+| Total | 71.5  |
 |-------|-------|
 
 |  Day  | Hours |  Day  | Hours |  Day  | Hours |  Day  | Hours |
@@ -496,5 +501,5 @@ It will be used for the demo.
 | 11/09 |  1.5  | 11/10 |  3.0  | 11/13 |  0.5  | 11/14 |  2.0  |
 | 11/17 |  2.0  | 11/18 |  4.0  | 11/20 |  2.0  | 11/21 |  0.5  |
 | 11/22 |  4.0  | 11/23 |  1.0  | 11/24 |  3.0  | 11/25 |  8.5  |
-| 11/27 |  0.5  | 11/30 |  1.5  | 12/01 |  1.5  | 12/03 |  0.5  |
+| 11/27 |  0.5  | 11/30 |  1.5  | 12/01 |  1.5  | 12/03 |  1.0  |
 
