@@ -462,9 +462,26 @@ Started populating the database with element that will be used during the demo.
 
 ---
 
+### 12/1/2019
+### From 15:00 to 16:30 EST (1.5 hours)
+Meeting with the group to complete project integration.
+
+We were able to fully connect the user frontend.
+
+Personally, I do not know how the admin frontend is coming along, as it wasn't discussed in depth during the meeting.
+
+---
+### 12/3/2019
+### From 0:30 to 1:00 EST (0.5 hours)
+Populated the database following the graph pinned on Slack (provided by the professor).
+
+It will be used for the demo.
+
+---
+
 ## Time Tally
 
-| Total | 69.0  |
+| Total | 71.0  |
 |-------|-------|
 
 |  Day  | Hours |  Day  | Hours |  Day  | Hours |  Day  | Hours |
@@ -479,5 +496,5 @@ Started populating the database with element that will be used during the demo.
 | 11/09 |  1.5  | 11/10 |  3.0  | 11/13 |  0.5  | 11/14 |  2.0  |
 | 11/17 |  2.0  | 11/18 |  4.0  | 11/20 |  2.0  | 11/21 |  0.5  |
 | 11/22 |  4.0  | 11/23 |  1.0  | 11/24 |  3.0  | 11/25 |  8.5  |
-| 11/27 |  0.5  | 11/30 |  1.5  |
+| 11/27 |  0.5  | 11/30 |  1.5  | 12/01 |  1.5  | 12/03 |  0.5  |
 
