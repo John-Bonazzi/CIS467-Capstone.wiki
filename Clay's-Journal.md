@@ -194,6 +194,17 @@ Updated UI look. Refactored code and got just client to front end. Cleaned up UI
 Attempted to push to Heroku. Created new repository and got user client hosted on Heroku
 #
 
+**12/01/2019**
+
+**From 3:00 to 4:00 EST (1.0 Hours)**
+Met with team to discuss project deliverables, and populating the database. Helped with project abstract 
+#
+
+**12/03/2019**
+
+**From 1:00 to 8:00 EST (7.0 Hours)**
+Attempted to add cookies to project. Worked on styling for mobile. Worked on Heroku issues with browser support and Redux integration. Debugged axios get request. Got Next button to call next object (need cookies disabled on server to test).
+#
 
 ## Time Tally
 |  Day  | Hours |
@@ -229,5 +240,7 @@ Attempted to push to Heroku. Created new repository and got user client hosted o
 | 11/24 |  5.5  |
 | 11/30 |  1.0  |
 | 12/01 |  6.5  |
-| Total |  88.0 |
+| 12/01 |  1.0  |
+| 12/03 |  7.0  |
+| Total |  96.0 |
 
