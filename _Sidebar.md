@@ -35,7 +35,7 @@
 
 ## Release
 ### Documents
-- [Abstract]()
+- [Abstract](https://github.com/GionataB/CIS467-Capstone/wiki/Abstract)
 - [Presentation](https://docs.google.com/presentation/d/1rO3n-OnZOcrh2CkQwx12UYtD-5JAdlmHO8FhcUYLzSE/edit?usp=sharing)
 
 ### Web-apps
