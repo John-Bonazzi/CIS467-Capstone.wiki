@@ -206,6 +206,14 @@ Met with team to discuss project deliverables, and populating the database. Help
 Attempted to add cookies to project. Worked on styling for mobile. Worked on Heroku issues with browser support and Redux integration. Debugged axios get request. Got Next button to call next object (need cookies disabled on server to test).
 #
 
+**12/04/2019**
+
+**From 2:00 to 6:00 EST (4.0 Hours)**
+Finally got Heroku working for all browsers and all users. Cleaned up transitions between questions. Worked on Final Answer box and getting component to hide/show. Worked on colors in style, added CIS webpage as background to see how it could potentially look.
+
+Got buttons to be modular (created dynamically based on how many answers are tied to a question.
+#
+
 ## Time Tally
 |  Day  | Hours |
 |-------|-------|
@@ -242,5 +250,6 @@ Attempted to add cookies to project. Worked on styling for mobile. Worked on Her
 | 12/01 |  6.5  |
 | 12/01 |  1.0  |
 | 12/03 |  7.0  |
-| Total |  96.0 |
+| 12/04 |  4.0  |
+| Total | 100.0 |
 
