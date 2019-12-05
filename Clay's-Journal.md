@@ -214,6 +214,12 @@ Finally got Heroku working for all browsers and all users. Cleaned up transition
 Got buttons to be modular (created dynamically based on how many answers are tied to a question.
 #
 
+**12/04/2019**
+
+**From 8:00 to 9:00 EST (1.0 Hours)**
+Got answer recognition working and saved in an array. Got final Card to show/hide at the end of the session. Working on protection cases.
+#
+
 ## Time Tally
 |  Day  | Hours |
 |-------|-------|
@@ -251,5 +257,6 @@ Got buttons to be modular (created dynamically based on how many answers are tie
 | 12/01 |  1.0  |
 | 12/03 |  7.0  |
 | 12/04 |  4.0  |
-| Total | 100.0 |
+| 12/04 |  1.0  |
+| Total | 101.0 |
 
