@@ -220,6 +220,18 @@ Got buttons to be modular (created dynamically based on how many answers are tie
 Got answer recognition working and saved in an array. Got final Card to show/hide at the end of the session. Working on protection cases.
 #
 
+**12/05/2019**
+
+**From 10:00 to 12:00 EST (2.0 Hours)**
+PCEC Project day presenting 
+#
+
+**12/06/2019**
+
+**From 2:00 to 6:00 EST (4.0 Hours)**
+Worked on Use case errors so it doesnt crash. Got Final card to display everything correctly. Removed next button and just added functionality to the answer buttons.
+#
+
 ## Time Tally
 |  Day  | Hours |
 |-------|-------|
@@ -258,5 +270,7 @@ Got answer recognition working and saved in an array. Got final Card to show/hid
 | 12/03 |  7.0  |
 | 12/04 |  4.0  |
 | 12/04 |  1.0  |
-| Total | 101.0 |
+| 12/05 |  2.0  |
+| 12/06 |  6.0  |
+| Total | 107.0 |
 
