@@ -232,6 +232,12 @@ PCEC Project day presenting
 Worked on Use case errors so it doesnt crash. Got Final card to display everything correctly. Removed next button and just added functionality to the answer buttons.
 #
 
+**12/08/2019**
+
+**From 3:00 to 5:00 EST (2.0 Hours)**
+Downloaded Ryan's code and combined it with mine to host on Heroku. Added information on Admin Side, added Courses Section that displays all courses as "Media" from reactstrap.
+#
+
 ## Time Tally
 |  Day  | Hours |
 |-------|-------|
@@ -272,5 +278,6 @@ Worked on Use case errors so it doesnt crash. Got Final card to display everythi
 | 12/04 |  1.0  |
 | 12/05 |  2.0  |
 | 12/06 |  6.0  |
-| Total | 107.0 |
+| 12/08 |  2.0  |
+| Total | 109.0 |
 
