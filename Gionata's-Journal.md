@@ -484,9 +484,20 @@ Code deployed on GitHub.
 
 ---
 
+### 12/8/2019
+### From 11:00 to 13:30 EST (2.5 hours)
+Completed the PUT request to allow for the server to make changes to any section of a database entry.
+
+### From 15:00 to 16:00 EST (1.0 hours)
+Meeting with the group.
+
+Worked on styling the documentation using html tags, to make it look nicer
+
+---
+
 ## Time Tally
 
-| Total | 71.5  |
+| Total | 75.0  |
 |-------|-------|
 
 |  Day  | Hours |  Day  | Hours |  Day  | Hours |  Day  | Hours |
@@ -502,4 +513,5 @@ Code deployed on GitHub.
 | 11/17 |  2.0  | 11/18 |  4.0  | 11/20 |  2.0  | 11/21 |  0.5  |
 | 11/22 |  4.0  | 11/23 |  1.0  | 11/24 |  3.0  | 11/25 |  8.5  |
 | 11/27 |  0.5  | 11/30 |  1.5  | 12/01 |  1.5  | 12/03 |  1.0  |
+| 12/08 |  3.5  |
 
