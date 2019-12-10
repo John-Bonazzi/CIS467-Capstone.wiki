@@ -498,14 +498,22 @@ Worked on styling the documentation using html tags, to make it look nicer.
 ### From 0:00 to 1:30 EST (1.5 hours)
 Continued working on styling the documentation.
 
-### From 18:00 to 19:00 EST (1.0 hours)
+### From 18:00 to 19:00 EST (1.0 hour)
 Worked on the video and final report.
+
+### From 23:00 to 0:00 EST (1.0 hour)
+Continued working on styling the documentation.
+
+---
+### 12/10/2019
+### From 0:00 to 0:30 EST (0.5 hours)
+Finished working on styling the documentation.
 
 ---
 
 ## Time Tally
 
-| Total | 77.5  |
+| Total | 79.0  |
 |-------|-------|
 
 |  Day  | Hours |  Day  | Hours |  Day  | Hours |  Day  | Hours |
@@ -521,5 +529,5 @@ Worked on the video and final report.
 | 11/17 |  2.0  | 11/18 |  4.0  | 11/20 |  2.0  | 11/21 |  0.5  |
 | 11/22 |  4.0  | 11/23 |  1.0  | 11/24 |  3.0  | 11/25 |  8.5  |
 | 11/27 |  0.5  | 11/30 |  1.5  | 12/01 |  1.5  | 12/03 |  1.0  |
-| 12/08 |  3.5  | 12/09 |  2.5  |
+| 12/08 |  3.5  | 12/09 |  3.5  | 12/10 |  0.5  |
 
