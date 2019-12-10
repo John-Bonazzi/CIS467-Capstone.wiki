@@ -491,13 +491,21 @@ Completed the PUT request to allow for the server to make changes to any section
 ### From 15:00 to 16:00 EST (1.0 hours)
 Meeting with the group.
 
-Worked on styling the documentation using html tags, to make it look nicer
+Worked on styling the documentation using html tags, to make it look nicer.
+
+---
+### 12/9/2019
+### From 0:00 to 1:30 EST (1.5 hours)
+Continued working on styling the documentation.
+
+### From 18:00 to 19:00 EST (1.0 hours)
+Worked on the video and final report.
 
 ---
 
 ## Time Tally
 
-| Total | 75.0  |
+| Total | 77.5  |
 |-------|-------|
 
 |  Day  | Hours |  Day  | Hours |  Day  | Hours |  Day  | Hours |
@@ -513,5 +521,5 @@ Worked on styling the documentation using html tags, to make it look nicer
 | 11/17 |  2.0  | 11/18 |  4.0  | 11/20 |  2.0  | 11/21 |  0.5  |
 | 11/22 |  4.0  | 11/23 |  1.0  | 11/24 |  3.0  | 11/25 |  8.5  |
 | 11/27 |  0.5  | 11/30 |  1.5  | 12/01 |  1.5  | 12/03 |  1.0  |
-| 12/08 |  3.5  |
+| 12/08 |  3.5  | 12/09 |  2.5  |
 
