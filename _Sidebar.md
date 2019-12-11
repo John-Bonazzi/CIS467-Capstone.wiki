@@ -38,7 +38,8 @@
 - [Abstract](https://github.com/GionataB/CIS467-Capstone/wiki/Abstract)
 - [Presentation](https://docs.google.com/presentation/d/1rO3n-OnZOcrh2CkQwx12UYtD-5JAdlmHO8FhcUYLzSE/edit?usp=sharing)
 
-###[Final Report]
+### Final Report
+- [Google Doc version](https://docs.google.com/document/d/1-t1lwVucHNKR0UIJYkYeYq4af3b1CwI1jEef5er8vSk/edit?usp=sharing)
 
 ### Web-apps
 - [Server](https://nameless-depths-96465.herokuapp.com/)
