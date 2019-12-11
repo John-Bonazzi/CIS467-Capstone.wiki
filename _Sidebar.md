@@ -39,7 +39,8 @@
 - [Presentation](https://docs.google.com/presentation/d/1rO3n-OnZOcrh2CkQwx12UYtD-5JAdlmHO8FhcUYLzSE/edit?usp=sharing)
 - [Poster](https://drive.google.com/file/d/1P_n4bp7wBc8kWPA69MmU0Mw9Q1i1JAdU/view?usp=sharing)
 
-### [Video]()
+### [Video](https://youtu.be/MrGrGU1d7xE)
+- [Download](https://drive.google.com/open?id=1RTcvSWwO0IQTTmBpQAjbhr25ivwUhHeL)
 
 ### [Final Report](https://github.com/GionataB/CIS467-Capstone/wiki/Final-Report)
 - [Project Description](https://github.com/GionataB/CIS467-Capstone/wiki/Final-Report#gvsu-exploration-bot)
