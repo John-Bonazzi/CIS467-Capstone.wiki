@@ -37,6 +37,7 @@
 ### Documents
 - [Abstract](https://github.com/GionataB/CIS467-Capstone/wiki/Abstract)
 - [Presentation](https://docs.google.com/presentation/d/1rO3n-OnZOcrh2CkQwx12UYtD-5JAdlmHO8FhcUYLzSE/edit?usp=sharing)
+- [Poster](https://drive.google.com/file/d/1P_n4bp7wBc8kWPA69MmU0Mw9Q1i1JAdU/view?usp=sharing)
 
 ### [Video]()
 
