@@ -510,10 +510,19 @@ Continued working on styling the documentation.
 Finished working on styling the documentation.
 
 ---
+### 12/11/2019
+### From 0:00 to 1:30 EST (1.5 hours)
+Checked the final report for grammar errors.
+
+Created the wiki page for the final report.
+
+Created a private channel on YouTube to host the video. It will be possible to download the video from a Google Drive link.
+
+---
 
 ## Time Tally
 
-| Total | 79.0  |
+| Total | 80.5  |
 |-------|-------|
 
 |  Day  | Hours |  Day  | Hours |  Day  | Hours |  Day  | Hours |
@@ -529,5 +538,5 @@ Finished working on styling the documentation.
 | 11/17 |  2.0  | 11/18 |  4.0  | 11/20 |  2.0  | 11/21 |  0.5  |
 | 11/22 |  4.0  | 11/23 |  1.0  | 11/24 |  3.0  | 11/25 |  8.5  |
 | 11/27 |  0.5  | 11/30 |  1.5  | 12/01 |  1.5  | 12/03 |  1.0  |
-| 12/08 |  3.5  | 12/09 |  3.5  | 12/10 |  0.5  |
+| 12/08 |  3.5  | 12/09 |  3.5  | 12/10 |  0.5  | 12/11 |  1.5  |
 
