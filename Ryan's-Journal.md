@@ -160,6 +160,36 @@ Fixed 200 issues with Gionata, worked on sprint report, and worked on poster
 **From 07:00 to 10:00 EST (3.0 hours)**
 Made progress on admin-front end, added more options of adding a question
 #
+**11/27/2019**
+
+**From 12:00 to 3:00 EST (3.0 hours)**
+Continue progress with admin-front end, making changes to accommodate new database
+#
+**12/1/2019**
+
+**From 03:00 to 5:00 EST (2.0 hours)**
+Meet with group to work discuss the current state of things and work on deliverables
+#
+**12/4/2019**
+
+**From 10:00 to 12:00 EST (2.0 hours)**
+Continue work on the admin side to be more prepared for the presentation tomorrow
+#
+**12/5/2019**
+
+**From 10:00 to 12:00 EST (2.0 hours)**
+Present current state of project at project fair
+#
+**12/8/2019**
+
+**From 03:00 to 5:00 EST (2.0 hours)**
+Finish the development of the admin side and work with Clay to bring it all together
+#
+**12/10/2019**
+
+**From 06:00 to 9:00 EST (3.0 hours)**
+Finish the rest of the deliverables for the project
+#
 ## Time Tally
 |  Day  | Hours |
 |-------|-------|
@@ -193,4 +223,10 @@ Made progress on admin-front end, added more options of adding a question
 |  11/23|  4.0  |
 |  11/24|  2.5  |
 |  11/24|  3.0  |
-| Total |  62.5 |
+|  11/27|  3.0  |
+|  12/01|  2.0  |
+|  12/04|  2.0  |
+|  12/05|  2.0  |
+|  12/08|  2.0  |
+|  12/10|  2.0  |
+| Total |  76.5 |
