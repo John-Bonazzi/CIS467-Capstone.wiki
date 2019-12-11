@@ -38,6 +38,8 @@
 - [Abstract](https://github.com/GionataB/CIS467-Capstone/wiki/Abstract)
 - [Presentation](https://docs.google.com/presentation/d/1rO3n-OnZOcrh2CkQwx12UYtD-5JAdlmHO8FhcUYLzSE/edit?usp=sharing)
 
+### [Video]()
+
 ### [Final Report](https://github.com/GionataB/CIS467-Capstone/wiki/Final-Report)
 - [Project Description](https://github.com/GionataB/CIS467-Capstone/wiki/Final-Report#gvsu-exploration-bot)
 - [Code of Ethics](https://github.com/GionataB/CIS467-Capstone/wiki/Final-Report#software-engineering-code-of-ethics-and-professional-practice)
