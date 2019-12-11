@@ -25,7 +25,9 @@ It provides a variety of tools that abstract many database queries, and puts lim
 
 # GVSU Exploration Bot
 
-## [![Video link]()]()
+## Project Video
+
+[![Video link](http://img.youtube.com/vi/-L9j2SwYFWU/0.jpg)](https://youtu.be/-L9j2SwYFWU)
 
 ## User Front-End - Clay Negen
 When starting the creation of the front end, I had no knowledge of web development or anything of the nature. After 6 sprints and a completed project, I have learned so much about Web Development, API’s, hosting, and so much more. As described before, the front end appears as a chat-like window in the lower right-hand corner of the screen and acts as a question / answer guide that results in a recommended CIS course. 
