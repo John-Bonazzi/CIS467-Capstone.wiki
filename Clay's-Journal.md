@@ -238,6 +238,13 @@ Worked on Use case errors so it doesnt crash. Got Final card to display everythi
 Downloaded Ryan's code and combined it with mine to host on Heroku. Added information on Admin Side, added Courses Section that displays all courses as "Media" from reactstrap.
 #
 
+**12/10/2019**
+
+**From 6:00 to 8:00 EST (2.0 Hours)**
+Added Demo section, and finally got Icon on FAB. Finalized code and pushed to Heroku for video Demo's.
+Worked on Sprint 6 report and Video
+#
+
 ## Time Tally
 |  Day  | Hours |
 |-------|-------|
@@ -279,5 +286,6 @@ Downloaded Ryan's code and combined it with mine to host on Heroku. Added inform
 | 12/05 |  2.0  |
 | 12/06 |  6.0  |
 | 12/08 |  2.0  |
-| Total | 109.0 |
+| 12/08 |  2.0  |
+| Total | 111.0 |
 
