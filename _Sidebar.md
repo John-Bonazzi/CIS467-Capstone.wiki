@@ -57,5 +57,5 @@
 
 ## Journals
 * [Clay Negen](https://github.com/GionataB/CIS467-Capstone/wiki/Clay's-Journal)
-* [Gionata Bonazzi](https://github.com/GionataB/CIS467-Capstone/wiki/Gionata's-Journal)
+* [John Bonazzi](https://github.com/GionataB/CIS467-Capstone/wiki/Gionata's-Journal)
 * [Ryan Eisenbarth](https://github.com/GionataB/CIS467-Capstone/wiki/Ryan's-Journal)
